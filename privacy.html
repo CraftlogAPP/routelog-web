@@ -47,7 +47,7 @@
 </a>
 <div class="lang"><a href="datenschutz.html">DE</a> · <a href="privacy.html" aria-current="page">EN</a></div>
 <h1>Privacy Policy</h1>
-<p class="muted">Last updated: November 2026</p>
+<p class="muted">Last updated: December 2026</p>
 
 <p>This policy explains how the mobile app <strong>TourDex</strong> (the “App”) processes personal data, in line with the EU GDPR.</p>
 
@@ -60,7 +60,7 @@ Email: <a href="mailto:datenschutz@dexware.app">datenschutz@dexware.app</a>
 </p>
 
 <h2>2. Core principle: local-first</h2>
-<p>TourDex is built local-first: your trips, places, vehicles and settings are stored <strong>locally on your device</strong> by default. Data is only transmitted to servers (a) if you create an account for cloud synchronization (section 3) and (b) for the optional AI categorization (section 5). Without an account and with AI turned off, your data stays solely on your device.</p>
+<p>TourDex is built local-first: your trips, places, vehicles and settings are stored <strong>locally on your device</strong> by default. Data is only transmitted to servers in the following cases: (a) if you create an account for cloud synchronization (section 3), (b) for the optional AI categorization (section 5), (c) for the address search and route estimate when you enter addresses (section 5a) and (d) when you send us feedback (section 5b). Without an account and with AI turned off, your trips stay solely on your device; the services named in section 5a then only receive your search queries or the coordinates of the addresses you enter.</p>
 
 <h2>3. User account and cloud synchronization (optional)</h2>
 <p>You can use TourDex entirely locally without an account. If you create an account to back up your data and make it available across devices, we process:</p>
@@ -94,6 +94,9 @@ Email: <a href="mailto:datenschutz@dexware.app">datenschutz@dexware.app</a>
 
 <h2>5a. Address search and route estimate</h2>
 <p>When you enter an address in the App (e.g. when adding a trip manually), the App suggests matching addresses. For this, your search text – and, if already entered, the coordinates of the start address to sort the suggestions – is sent to the search service <strong>Photon</strong> of komoot GmbH (Germany). To estimate the distance and driving time between two addresses, their coordinates are sent to the routing service <strong>Valhalla</strong> operated by Christian Dresel (valhalla.dresel.systems, Fürth, Germany), only if both points lie in the area around Germany, Austria, Switzerland and Liechtenstein (a rough frame around the countries the service covers). The App sends the coordinates in the body of the request, not in the URL; according to the operator, the body is not logged, and other access data (including IP address and time) is deleted after 14 days. IPv4 connections pass through an upstream relay server in Germany that only forwards the encrypted connection and cannot read it. If the service is unavailable or the points are outside this area, the App estimates the distance itself from the straight-line distance, without any transfer. App versions up to 1.1.13 send the coordinates to the public routing service <strong>OSRM</strong> (Project OSRM, router.project-osrm.org) instead. For all of these services your IP address is necessarily transmitted; no account or device identifiers are sent. Legal basis: Art. 6(1)(b) GDPR (providing the feature). Without entering an address, nothing is transmitted.</p>
+
+<h2>5b. Feedback (“Fehler melden”, “Verbesserung vorschlagen”)</h2>
+<p>If you send us feedback in the App (“Fehler melden” = report a bug, “Verbesserung vorschlagen” = suggest an improvement), we store your text, the time, the app version, device type and operating system, as well as your account ID and email address so that we can reply. With “Fehler melden”, the App (from version 1.1.15) also attaches the most recent technical error messages it has recorded on your device (no more than 14 days old, e.g. why a logo could not be processed: time, area, error text) – without photos, names, location or file paths; the attachment is part of the report you send. The data is stored on our central Dexware server at Supabase (EU data center). Please do not include data about other people in your message. Legal basis: Art. 6(1)(b) and (f) GDPR (support and improvement of the App). We keep feedback as long as we need it for handling and further development; on request we delete it at any time (email to <a href="mailto:datenschutz@dexware.app">datenschutz@dexware.app</a>).</p>
 
 <h2>6. Subscriptions / in-app purchases</h2>
 <p>Subscriptions (“TourDex Pro”) are handled by the Google Play Store or the Apple App Store. Payment and contract data are processed by that provider under its privacy terms. We only receive your subscription status, never payment details. To manage subscriptions and purchase status we use <strong>RevenueCat, Inc.</strong> (USA); purchase/receipt data and a pseudonymous user ID are transmitted, no real names (third-country transfer based on the EU Standard Contractual Clauses).</p>
