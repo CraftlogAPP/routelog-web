@@ -7,7 +7,7 @@ Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Anga
 ## Was TourDex macht
 
 - Automatisches GPS-Tracking: Fahrten starten und stoppen von selbst, auch wenn die App geschlossen ist. Mehrere Fahrzeuge, jedes mit eigenem Kilometerstand.
-- KI-Kategorisierung: Geschäftlich, Arbeitsweg oder privat: vorgeschlagen aus Ziel, Uhrzeit, Wochentag und deinen gespeicherten Orten wie Zuhause, Büro und Stammkunden.
+- Kategorie als Vorschlag: Geschäftlich, Arbeitsweg oder privat: vorgeschlagen aus Ziel, Uhrzeit, Wochentag und deinen gespeicherten Orten wie Zuhause, Büro und Stammkunden. Das rechnet dein Handy selbst, eine KI hilft nur, wenn du sie einschaltest.
 - PDF für deine Steuerunterlagen: Mit Pro am Monatsende ein sauberes PDF für deine Steuerunterlagen bzw. die Steuerberatung, mit Kilometerstand, sobald der Anfangsstand beim Fahrzeug hinterlegt ist. Fahrten liegen auf dem Gerät, mit Konto optional in der EU-Cloud. Keine Werbung.
 
 ## Am PC im Dexware-Dashboard
@@ -21,7 +21,7 @@ Aufgezeichnet wird in der App. Im Dexware-Dashboard am Computer siehst du alle F
 
 ## Preise
 
-- Gratis (für immer): 10 Fahrten pro Monat; Automatisches GPS-Tracking; KI-Kategorisierung; Mehrere Fahrzeuge; Dashboard & gespeicherte Orte
+- Gratis (für immer): 10 Fahrten pro Monat; Automatisches GPS-Tracking; Kategorie als Vorschlag; Mehrere Fahrzeuge; Dashboard & gespeicherte Orte
 - Pro: 4,99 € im Monat oder 49,99 € im Jahr – fast 10 € günstiger als monatlich. Enthält: Unbegrenzte Fahrten; PDF-Export mit Kilometerstand & Änderungsprotokoll; Eigenes Logo & Akzentfarbe im PDF; Alles aus Free inklusive; Bevorzugter Support
 - Preise inkl. MwSt., Abo jederzeit kündbar.
 
@@ -32,7 +32,7 @@ Aufgezeichnet wird in der App. Im Dexware-Dashboard am Computer siehst du alle F
 - Muss ich die App jedes Mal starten? Nein. Das Tracking läuft im Hintergrund und erkennt Fahrten von selbst. Eine vergessene Fahrt trägst du in Sekunden von Hand nach.
 - In welchen Ländern funktioniert TourDex? Kilometersätze, Währung und Einheiten passen für Deutschland, Österreich, die Schweiz, Großbritannien und die Niederlande. Die App spricht Deutsch, Englisch, Französisch und Niederländisch.
 - Kann ich meine Fahrten auch am Computer ansehen? Ja, im Dexware-Dashboard im Browser: Fahrten, Fahrzeuge, Orte und das Fahrtenbuch-PDF.
-- Wo speichert TourDex meine Fahrten? Zuerst auf deinem Gerät. Mit Konto werden sie optional in der EU-Cloud in Frankfurt gesichert. Für die KI-Einordnung gehen Start, Ziel und Uhrzeit einer Fahrt an einen KI-Dienst; abschalten kannst du das unter „Mehr → Fahrten per KI einordnen“, dann ordnen nur Regeln auf dem Gerät ein.
+- Wo speichert TourDex meine Fahrten? Zuerst auf deinem Gerät. Mit Konto werden sie optional in der EU-Cloud in Frankfurt gesichert. Die Kategorie schlagen Regeln auf dem Gerät vor.
 - Alle Antworten: https://tourdex.dexware.app/#faq
 
 ## Seiten
