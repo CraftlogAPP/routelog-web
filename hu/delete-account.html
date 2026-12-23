@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="hu" class="dxu dxu-recht">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fiók és adatok törlése — TourDex</title>
+<meta name="description" content="TourDex-fiók törlése: lépésről lépésre, hogyan törölhető a fiók és a hozzá tárolt adatok." />
+<meta name="robots" content="noindex, follow" />
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png" />
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
+<style>
+  body { background:#0F1923; color:#F1F5F9; font-family: system-ui, -apple-system, sans-serif; line-height:1.7; max-width:760px; margin:0 auto; padding:48px 24px; }
+  h1 { font-size:32px; margin-bottom:8px; }
+  h2 { font-size:20px; margin:32px 0 8px; color:#3B82F6; }
+  p, li { color:#C0CAD6; font-size:16px; }
+  ol, ul { margin:8px 0 8px 20px; }
+  li { margin-bottom:6px; }
+  a { color:#60A5FA; }
+  strong { color:#F1F5F9; }
+  .note { background:#16222E; border:1px solid #25323F; border-radius:12px; padding:16px; font-size:15px; color:#94A3B8; margin:24px 0; }
+  .muted { color:#5A6B7B; font-size:14px; }
+  .back { display:inline-flex; align-items:center; gap:8px; color:#94A3B8; font-size:14px; margin-bottom:40px; text-decoration:none; transition:color .2s; }
+  .back:hover { color:#3B82F6; }
+  .back svg { width:16px; height:16px; }
+</style>
+  <!-- dxu:start --><link rel="preload" href="/assets/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin /><link rel="stylesheet" href="/assets/seiten.css?v=2112a" /><script src="/assets/seiten.js?v=2112a" data-inhalt="Ezen az oldalon" defer></script><!-- dxu:ende -->
+  <link rel="canonical" href="https://tourdex.dexware.app/hu/delete-account.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TourDex" />
+  <meta property="og:locale" content="hu_HU" />
+  <meta property="og:title" content="Fiók és adatok törlése — TourDex" />
+  <meta property="og:description" content="TourDex-fiók törlése: lépésről lépésre, hogyan törölhető a fiók és a hozzá tárolt adatok." />
+  <meta property="og:url" content="https://tourdex.dexware.app/hu/delete-account.html" />
+  <meta property="og:image" content="https://tourdex.dexware.app/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://tourdex.dexware.app/hu/delete-account.html#webpage","url":"https://tourdex.dexware.app/hu/delete-account.html","name":"Fiók és adatok törlése","description":"TourDex-fiók törlése: lépésről lépésre, hogyan törölhető a fiók és a hozzá tárolt adatok.","inLanguage":"hu","isPartOf":{"@type":"WebSite","url":"https://tourdex.dexware.app/hu/","name":"TourDex"},"publisher":{"@type":"Organization","@id":"https://dexware.app/#organization","name":"Dexware","url":"https://dexware.app/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TourDex","item":"https://tourdex.dexware.app/hu/"},{"@type":"ListItem","position":2,"name":"Fiók és adatok törlése","item":"https://tourdex.dexware.app/hu/delete-account.html"}]}]}</script>
+  <style>
+    .translation { border-left: 3px solid var(--akz); background: color-mix(in oklab, var(--akz) 10%, transparent); border-radius: 0 10px 10px 0; padding: 10px 14px; margin: 20px 0 8px; }
+    nav.langs { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--linie); display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 14px; }
+    nav.langs :is(a, span) { padding: 6px 0; }
+    nav.langs [aria-current] { color: var(--tinte); font-weight: 600; }
+    .zurueck { margin-top: 36px; }
+  </style>
+</head>
+<body>
+<!-- dxu:kopf --><div class="dxu-top"><div class="dxu-in"><a class="dxu-brand" href="/hu/"><img src="/assets/apps/tourdex-192.webp" alt="" width="34" height="34" /><span>Tour<b>Dex</b></span></a><div class="dxu-lang"><a class="lang-switch" href="/konto-loeschen.html" hreflang="de" lang="de">Deutsch</a></div></div><i class="dxu-lesen" aria-hidden="true"></i></div><nav class="dxu-reiter" aria-label="Jogi információk"><div><a href="/hu/privacy.html">Adatvédelmi tájékoztató</a><a href="/hu/terms.html">Általános Szerződési Feltételek</a><a href="/hu/imprint.html">Impresszum</a><span aria-current="page">Fiók és adatok törlése</span><a href="/hu/support.html">Segítség és kapcsolat</a><a href="https://dexware.app/hu/kuendigen.html?app=tourdex">Szerződések felmondása itt</a></div></nav><!-- /dxu:kopf -->
+<div class="dxu-text" role="main">
+<p class="translation" role="note">Ez egy fordítás. Jogilag <a href="/konto-loeschen.html" hreflang="de" lang="de">a német nyelvű változat</a> az irányadó.</p>
+<h1>Fiók és adatok törlése</h1>
+<p class="muted">TourDex</p>
+
+<p>TourDex-fiókját és a hozzá tartozó adatokat bármikor törölheti. Erre két lehetőség van:</p>
+
+<h2>1. lehetőség: közvetlenül az alkalmazásban</h2>
+<ol>
+  <li>Nyissa meg a TourDexet, és lépjen a <strong>Továbbiak</strong> fülre.</li>
+  <li>Az oldal alján (bejelentkezve látható) koppintson a <strong>„Fiók törlése”</strong> gombra.</li>
+  <li>Erősítse meg a párbeszédablakban. A fiókja és a felhőben mentett összes adat azonnal és véglegesen törlődik.</li>
+</ol>
+<p class="muted">Megjegyzés: a „Fiók és adatok” szakaszban lévő „Összes adat törlése” csak a készüléken lévő utakat távolítja el, a felhőfiókját nem.</p>
+
+<h2>2. lehetőség: kérés e-mailben</h2>
+<p>Írjon e-mailt a <a href="mailto:support@dexware.app">support@dexware.app</a> címre <strong>„Fiók törlése”</strong> tárggyal arról az e-mail-címről, amellyel regisztrált. Fiókját és az összes hozzá tartozó adatot <strong>30 napon</strong> belül töröljük, és a törlést visszaigazoljuk Önnek.</p>
+
+<h2>Mely adatok törlődnek?</h2>
+<ul>
+  <li>A fiókja és az e-mail-címe</li>
+  <li>A felhőben mentett összes út, jármű és hely</li>
+  <li>A fiókjához tartozó szinkronizálási adatok</li>
+</ul>
+
+<h2>Mi maradhat meg?</h2>
+<p>Azokat az adatokat, amelyeket jogi okokból meg kell őriznünk (pl. a Google Play Áruházon keresztüli vásárlások számlái és adóügyi bizonylatai), a jogszabályban előírt ideig megőrizzük, majd töröljük. A vásárlásokat és elszámolásokat a Google kezeli; előfizetését a Google-fiókja beállításaiban mondhatja fel.</p>
+
+<div class="note">Megjegyzés: a <strong>fiók nélkül</strong>, csak helyben az alkalmazásban mentett utak kizárólag az Ön készülékén vannak. Ezeket a „Továbbiak” alatti „Összes adat törlése” ponttal vagy az alkalmazás eltávolításával törölheti.</div>
+</div>
+</body>
+</html>
+<p class="zurueck"><a href="/hu/">← Vissza a kezdőlapra</a></p>
+<nav class="langs" aria-label="Nyelv"><a href="/konto-loeschen.html" hreflang="de" lang="de">Deutsch</a><a href="/en/delete-account.html" hreflang="en" lang="en">English</a><a href="/fr/delete-account.html" hreflang="fr" lang="fr">Français</a><a href="/it/delete-account.html" hreflang="it" lang="it">Italiano</a><a href="/nl/delete-account.html" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/delete-account.html" hreflang="pl" lang="pl">Polski</a><a href="/cs/delete-account.html" hreflang="cs" lang="cs">Čeština</a><span lang="hu" aria-current="page">Magyar</span><a href="/ro/delete-account.html" hreflang="ro" lang="ro">Română</a><a href="/bg/delete-account.html" hreflang="bg" lang="bg">Български</a><a href="/fi/delete-account.html" hreflang="fi" lang="fi">Suomi</a><a href="/sv/delete-account.html" hreflang="sv" lang="sv">Svenska</a><a href="/nb/delete-account.html" hreflang="nb" lang="nb">Norsk bokmål</a><a href="/da/delete-account.html" hreflang="da" lang="da">Dansk</a></nav>
