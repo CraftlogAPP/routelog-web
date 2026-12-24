@@ -47,7 +47,7 @@ Aufgezeichnet wird in der App. Im Dexware-Dashboard am Computer siehst du alle F
 
 ## Ratgeber
 
-- [Fahrtenbuch richtig führen: Pflichtangaben](https://tourdex.dexware.app/ratgeber-fahrtenbuch.html): Fahrtenbuch richtig führen: welche Angaben je Fahrt Pflicht sind, wann es sich gegenüber der 1-%-Regelung lohnt und warum eine Excel-Tabelle nicht genügt.
+- [Fahrtenbuch richtig führen: Regeln, Beispiel, Korrekturen](https://tourdex.dexware.app/ratgeber-fahrtenbuch.html): Ist ein Fahrtenbuch Pflicht, was muss je Fahrt hinein und darf man mit Tipp-Ex korrigieren? Mit Beispiel und den Regeln für Excel und App.
 
 ## Rechtliches
 

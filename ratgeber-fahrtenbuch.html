@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fahrtenbuch richtig führen: Pflichtangaben | TourDex</title>
-  <meta name="description" content="Fahrtenbuch richtig führen: welche Angaben je Fahrt Pflicht sind, wann es sich gegenüber der 1-%-Regelung lohnt und warum eine Excel-Tabelle nicht genügt." />
+  <title>Fahrtenbuch richtig führen: Regeln, Beispiel, Korrekturen</title>
+  <meta name="description" content="Ist ein Fahrtenbuch Pflicht, was muss je Fahrt hinein und darf man mit Tipp-Ex korrigieren? Mit Beispiel und den Regeln für Excel und App." />
   <meta name="theme-color" content="#0a1119" />
   <!-- seo:start -->
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
@@ -15,17 +15,17 @@
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="TourDex" />
   <meta property="og:locale" content="de_DE" />
-  <meta property="og:title" content="Fahrtenbuch richtig führen: Anforderungen, Pflichtangaben, Alternativen | TourDex" />
-  <meta property="og:description" content="Fahrtenbuch führen leicht gemacht: Was ein ordnungsgemäßes Fahrtenbuch verlangt, welche Angaben bei jeder Fahrt Pflicht sind, wann sich das Fahrtenbuch gegenüber der 1-%-Regelung lohnt — und warum eine Excel-Tabelle nicht genügt." />
+  <meta property="og:title" content="Fahrtenbuch richtig führen: Regeln, Beispiel, Korrekturen" />
+  <meta property="og:description" content="Ist ein Fahrtenbuch Pflicht, was muss je Fahrt hinein und darf man mit Tipp-Ex korrigieren? Mit Beispiel und den Regeln für Excel und App." />
   <meta property="og:url" content="https://tourdex.dexware.app/ratgeber-fahrtenbuch.html" />
   <meta property="og:image" content="https://tourdex.dexware.app/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Fahrtenbuch richtig führen: Anforderungen, Pflichtangaben, Alternativen | TourDex" />
-  <meta name="twitter:description" content="Fahrtenbuch führen leicht gemacht: Was ein ordnungsgemäßes Fahrtenbuch verlangt, welche Angaben bei jeder Fahrt Pflicht sind, wann sich das Fahrtenbuch gegenüber der 1-%-Regelung lohnt — und warum eine Excel-Tabelle nicht genügt." />
+  <meta name="twitter:title" content="Fahrtenbuch richtig führen: Regeln, Beispiel, Korrekturen" />
+  <meta name="twitter:description" content="Ist ein Fahrtenbuch Pflicht, was muss je Fahrt hinein und darf man mit Tipp-Ex korrigieren? Mit Beispiel und den Regeln für Excel und App." />
   <meta name="twitter:image" content="https://tourdex.dexware.app/og-image.png" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Fahrtenbuch richtig führen: Anforderungen, Pflichtangaben, Alternativen","description":"Fahrtenbuch führen leicht gemacht: Was ein ordnungsgemäßes Fahrtenbuch verlangt, welche Angaben bei jeder Fahrt Pflicht sind, wann sich das Fahrtenbuch gegenüber der 1-%-Regelung lohnt — und warum eine Excel-Tabelle nicht genügt.","image":"https://tourdex.dexware.app/og-image.png","inLanguage":"de","datePublished":"2026-08-03","dateModified":"2026-12-24","author":{"@type":"Organization","name":"Dexware","url":"https://dexware.app/"},"publisher":{"@type":"Organization","name":"Dexware","url":"https://dexware.app/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://tourdex.dexware.app/ratgeber-fahrtenbuch.html"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Fahrtenbuch richtig führen: Regeln, Beispiel, Korrekturen","description":"Ist ein Fahrtenbuch Pflicht, was muss je Fahrt hinein und darf man mit Tipp-Ex korrigieren? Mit Beispiel und den Regeln für Excel und App.","image":"https://tourdex.dexware.app/og-image.png","inLanguage":"de","datePublished":"2026-08-03","dateModified":"2026-12-24","author":{"@type":"Organization","name":"Dexware","url":"https://dexware.app/"},"publisher":{"@type":"Organization","name":"Dexware","url":"https://dexware.app/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://tourdex.dexware.app/ratgeber-fahrtenbuch.html"}}</script>
   <!-- seo:end -->
   <meta name="robots" content="all" />
   <link rel="preload" href="/assets/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -151,6 +151,14 @@
     .checklist h3 { margin-top: 0; }
     .checklist ul li::before { content: "✓"; color: var(--green); font-weight: 700; top: 6px; }
 
+    /* Beispiel-Tabelle */
+    .bsp { width: 100%; border-collapse: collapse; margin: 18px 0 20px; font-size: 15.5px; line-height: 1.5; color: #CBD6E2; }
+    .bsp caption { text-align: left; font-size: 14px; color: var(--muted); padding-bottom: 8px; }
+    .bsp th { text-align: left; font-size: 13.5px; font-weight: 600; color: var(--muted); padding: 8px 10px 8px 0; border-bottom: 1px solid var(--hairline); }
+    .bsp td { vertical-align: top; padding: 11px 10px 11px 0; border-bottom: 1px solid var(--hairline); }
+    .bsp td:nth-child(2) { white-space: nowrap; }
+    @media (max-width: 480px) { .bsp { font-size: 14.5px; } }
+
     /* FAQ */
     .faq { margin-top: 14px; }
     .faq details { background: linear-gradient(180deg, var(--surface), var(--surface2));
@@ -207,6 +215,30 @@
     "mainEntity": [
       {
         "@type": "Question",
+        "name": "Ist ein Fahrtenbuch Pflicht?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Für die Steuer nicht. Du kannst stattdessen die 1-%-Regelung nutzen, wenn du den Wagen auch privat fährst und ihre Voraussetzungen erfüllt sind. Wer das Fahrtenbuch wählt, braucht zusätzlich Belege für alle Kosten des Fahrzeugs. Nach einem Verkehrsverstoß mit unbekanntem Fahrer kann die Behörde dem Halter außerdem ein eigenes Fahrtenbuch vorschreiben (§ 31a StVZO)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Darf man im Fahrtenbuch Tipp-Ex verwenden?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Besser nicht. Änderungen müssen deutlich als solche erkennbar sein, und Tipp-Ex nimmt weg, was vorher dastand. Unser Rat: Streich den falschen Eintrag so durch, dass er lesbar bleibt, und schreib den richtigen mit Datum und Kürzel daneben. Ein Urteil eigens zu Tipp-Ex haben wir nicht gefunden."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Muss man das Fahrtenbuch das ganze Jahr führen?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ja, für die gesamte Zeit im Jahr, in der du das Fahrzeug nutzt. Ein Wechsel mitten im Jahr von der 1-%-Regelung zum Fahrtenbuch ist beim selben Fahrzeug nicht zulässig. Das hat der Bundesfinanzhof für Firmenwagen von Arbeitnehmern entschieden (VI R 35/12)."
+        }
+      },
+      {
+        "@type": "Question",
         "name": "Fahrtenbuch oder 1-%-Regelung — was lohnt sich?",
         "acceptedAnswer": {
           "@type": "Answer",
@@ -218,7 +250,7 @@
         "name": "Welche Angaben sind bei jeder Fahrt Pflicht?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Für jede betriebliche Fahrt gehören hinein: das Datum, der Kilometerstand zu Beginn und am Ende der Fahrt, das Reiseziel — bei Umwegen zusätzlich die gefahrene Route —, der Zweck der Fahrt und der aufgesuchte Geschäftspartner. Für Privatfahrten genügen die Kilometerangaben; Ziel, Zweck und Geschäftspartner müssen dort nicht offengelegt werden."
+          "text": "Für jede betriebliche Fahrt gehören hinein: das Datum, der Kilometerstand zu Beginn und am Ende der Fahrt, Start und Ziel, bei Umwegen auch die gefahrene Route, der Zweck der Fahrt und der aufgesuchte Geschäftspartner. Für Privatfahrten genügen die Kilometerangaben; Ziel, Zweck und Geschäftspartner müssen dort nicht offengelegt werden."
         }
       },
       {
@@ -234,7 +266,7 @@
         "name": "Werden elektronische Fahrtenbücher anerkannt?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Ja, elektronische Fahrtenbücher sind anerkannt — allerdings unter einer Bedingung: Nachträgliche Änderungen müssen technisch ausgeschlossen oder zumindest dokumentiert sein. Spätere Korrekturen müssen im Fahrtenbuch selbst zu sehen sein, mit ursprünglichem Wert und Zeitpunkt. Ein Protokoll, das erst jemand anders heraussuchen muss, reicht nicht. Eine frei editierbare Datei ohne jede Änderungsspur erfüllt sie nicht."
+          "text": "Ja, elektronische Fahrtenbücher sind anerkannt — allerdings unter einer Bedingung: Nachträgliche Änderungen müssen technisch ausgeschlossen oder zumindest dokumentiert sein. Spätere Korrekturen müssen im Fahrtenbuch selbst zu sehen sein, am besten mit ursprünglichem Wert und Zeitpunkt. Ein Protokoll, das erst jemand anders heraussuchen muss, reicht nicht. Eine frei editierbare Datei ohne jede Änderungsspur erfüllt sie nicht."
         }
       },
       {
@@ -256,28 +288,42 @@
     <div class="wrap" role="main">
     <div class="article-head">
       <span class="kicker">Ratgeber · Firmenwagen &amp; Steuern</span>
-      <h1>Fahrtenbuch richtig führen: Anforderungen, Pflichtangaben, <span class="accent">Alternativen</span></h1>
+      <h1>Fahrtenbuch richtig führen: Regeln, Beispiel, <span class="accent">Korrekturen</span></h1>
       <p class="ki-hinweis" style="margin:10px 0 22px;color:inherit;font-size:15.5px;line-height:1.5">Mit KI erstellt. Die <a href="#quellen">Quellen</a> stehen am Ende der Seite.</p>
-      <p class="land-hinweis" style="margin:16px 0 20px;padding:12px 16px;border:1px solid rgba(127,127,127,.35);border-radius:12px;font-size:14.5px;line-height:1.55"><strong>Gilt für welches Land?</strong> Dieser Ratgeber beschreibt das <strong>deutsche</strong> Steuerrecht. In <strong>Österreich</strong> und der <strong>Schweiz</strong> gelten eigene Regeln (z. B. andere Kilometersätze und Sachbezugswerte) — TourDex stellt die Sätze je Land ein, die Anforderungen ans Fahrtenbuch prüft Ihre Steuerberatung.</p>
+      <p class="land-hinweis" style="margin:16px 0 20px;padding:12px 16px;border:1px solid rgba(127,127,127,.35);border-radius:12px;font-size:14.5px;line-height:1.55"><strong>Gilt für welches Land?</strong> Dieser Ratgeber beschreibt das <strong>deutsche</strong> Steuerrecht. In <strong>Österreich</strong> und der <strong>Schweiz</strong> gelten eigene Regeln (z. B. andere Kilometersätze und Sachbezugswerte) — TourDex stellt die Sätze je Land ein, die Anforderungen ans Fahrtenbuch prüft deine Steuerberatung.</p>
       <p class="lead">
         Ein Fahrtenbuch ist schnell angefangen und ebenso schnell wertlos — eine vergessene Woche, eine
-        nachträglich „geglättete" Tabelle, und der ganze Aufwand war umsonst. Dieser Ratgeber erklärt, wann
+        nachträglich „geglättete“ Tabelle, und der ganze Aufwand war umsonst. Dieser Ratgeber erklärt, wann
         sich ein Fahrtenbuch überhaupt lohnt, was es enthalten muss und woran die meisten scheitern.
       </p>
       <div class="meta">
-        <span>Lesezeit ca. 6 Minuten</span>
+        <span>Lesezeit ca. 7 Minuten</span>
         <span>·</span>
         <span>Für Selbstständige, Freiberufler &amp; Firmenwagen-Nutzer</span>
       </div>
     </div>
 
     <article>
+      <div class="callout">
+        <div class="cl-t">Kurz beantwortet</div>
+        <ul style="margin-bottom:0">
+          <li><strong>Ist es Pflicht?</strong> Für die Steuer nicht. Ohne Fahrtenbuch gilt meist die 1-%-Regelung. <a class="inline" href="#pflicht">Mehr dazu</a></li>
+          <li><strong>Was muss hinein?</strong> Datum, Kilometerstand vorher und nachher, Start und Ziel, Zweck und wen du besucht hast. <a class="inline" href="#beispiel">Beispiel ansehen</a></li>
+          <li><strong>Geht Excel?</strong> Nein, dort lässt sich alles spurlos ändern.</li>
+          <li><strong>Verschrieben?</strong> Durchstreichen statt Tipp-Ex, damit der alte Eintrag lesbar bleibt. <a class="inline" href="#korrigieren">So geht es</a></li>
+          <li><strong>Wie lange?</strong> Das ganze Jahr, oder ab dem Tag, an dem du den Wagen bekommst.</li>
+        </ul>
+      </div>
+
       <div class="toc">
         <div class="t">Auf dieser Seite</div>
         <ol>
           <li><a href="#wozu">Wozu ein Fahrtenbuch — und wann es sich lohnt</a></li>
-          <li><a href="#ordnungsgemaess">Was „ordnungsgemäß geführt" bedeutet</a></li>
+          <li><a href="#pflicht">Ist ein Fahrtenbuch Pflicht?</a></li>
+          <li><a href="#ordnungsgemaess">Was „ordnungsgemäß geführt“ bedeutet</a></li>
           <li><a href="#pflichtangaben">Die Pflichtangaben je Fahrt</a></li>
+          <li><a href="#beispiel">Beispiel: So sehen die Einträge aus</a></li>
+          <li><a href="#korrigieren">Verschrieben? So korrigierst du richtig</a></li>
           <li><a href="#elektronisch">Elektronisch, Papier oder Excel?</a></li>
           <li><a href="#fehler">Der häufigste Fehler: nachträglich rekonstruieren</a></li>
           <li><a href="#faq">Häufige Fragen</a></li>
@@ -305,7 +351,23 @@
         sparen, kostet aber Disziplin — und zwar jeden einzelnen Tag, nicht nur zum Jahresende.</p>
       </div>
 
-      <h2 id="ordnungsgemaess">Was „ordnungsgemäß geführt" bedeutet</h2>
+      <h2 id="pflicht">Ist ein Fahrtenbuch Pflicht?</h2>
+      <p>
+        <strong>Für die Steuer nicht.</strong> Du entscheidest selbst, ob du eines führst. Wer es wählt, braucht dazu
+        <strong>Belege für alle Kosten</strong> des Fahrzeugs, vom Tanken bis zur Versicherung.
+      </p>
+      <p>
+        <strong>Dann aber das ganze Jahr.</strong> Beim selben Fahrzeug mitten im Jahr von der 1-%-Regelung zum Fahrtenbuch
+        zu wechseln, geht nicht. So hat es der Bundesfinanzhof für Firmenwagen von Arbeitnehmern entschieden. Fang also am
+        1. Januar an, oder an dem Tag, an dem du den Wagen bekommst.
+      </p>
+      <p>
+        <strong>Etwas anderes ist die Fahrtenbuchauflage.</strong> Lässt sich nach einem Verkehrsverstoß nicht feststellen,
+        wer gefahren ist, kann die Behörde dem Halter ein Fahrtenbuch vorschreiben (§&nbsp;31a StVZO). Darin stehen unter anderem
+        Name und Anschrift des Fahrers, die Uhrzeiten und eine Unterschrift. Ein Fahrtenbuch fürs Finanzamt reicht dafür meist nicht.
+      </p>
+
+      <h2 id="ordnungsgemaess">Was „ordnungsgemäß geführt“ bedeutet</h2>
       <p>
         Ein Fahrtenbuch wird nur berücksichtigt, wenn es <strong>ordnungsgemäß</strong> geführt ist. Hinter
         diesem Wort stecken drei Anforderungen, die zusammen erfüllt sein müssen:
@@ -336,7 +398,7 @@
         <ul>
           <li>Das <strong>Datum</strong> der Fahrt.</li>
           <li>Der <strong>Kilometerstand zu Beginn</strong> und der <strong>Kilometerstand am Ende</strong>.</li>
-          <li>Das <strong>Reiseziel</strong>, so genau, dass klar ist, wen du besucht hast, nur ein Straßenname reicht nicht — bei Umwegen zusätzlich die tatsächlich gefahrene Route.</li>
+          <li><strong>Start und Ziel</strong>, so genau, dass klar ist, wen du besucht hast. Ein Straßenname allein reicht nicht. Bei Umwegen gehört die gefahrene Route dazu.</li>
           <li>Der <strong>Zweck</strong> der Fahrt.</li>
           <li>Der aufgesuchte <strong>Geschäftspartner</strong>. Gibt es keinen, steht dort, was du erledigt hast, zum Beispiel der Besuch einer Behörde oder einer Baustelle.</li>
         </ul>
@@ -353,6 +415,34 @@
         im Fahrtenbuch. Sie werden getrennt gezählt, weil sie steuerlich eigene Regeln haben.
       </p>
 
+      <h2 id="beispiel">Beispiel: So sehen die Einträge aus</h2>
+      <table class="bsp">
+        <caption>Vier Fahrten an zwei Tagen, Namen und Zahlen sind erfunden</caption>
+        <thead><tr><th scope="col">Datum</th><th scope="col">Kilometer&shy;stand</th><th scope="col">Fahrt</th></tr></thead>
+        <tbody>
+          <tr><td>11.01.2027</td><td>24.310 bis<br>24.352</td><td><strong>Betrieblich:</strong> Betrieb bis Bäckerei Beispiel, Musterweg&nbsp;5, Musterstadt. Angebot besprochen.</td></tr>
+          <tr><td>11.01.2027</td><td>24.352 bis<br>24.401</td><td><strong>Betrieblich:</strong> Bäckerei Beispiel bis Betrieb, Rückfahrt vom Kundentermin. Umweg über Beispieldorf, Straße gesperrt.</td></tr>
+          <tr><td>11.01.2027</td><td>24.401 bis<br>24.409</td><td><strong>Betrieb bis Wohnung</strong></td></tr>
+          <tr><td>12.01.2027</td><td>24.409 bis<br>24.433</td><td><strong>Privat</strong></td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li><strong>Der Endstand einer Fahrt ist der Anfangsstand der nächsten.</strong> So siehst du sofort, ob eine Fahrt fehlt.</li>
+        <li><strong>Kürzel sind erlaubt</strong>, wenn klar ist, was gemeint ist, zum Beispiel „Betrieb“ für die eigene Firma.</li>
+        <li><strong>Beim Kunden genau sein.</strong> Steht nur eine Straße im Fahrtenbuch, hilft auch eine Liste nicht, die du später dazu schreibst.</li>
+      </ul>
+
+      <h2 id="korrigieren">Verschrieben? So korrigierst du richtig</h2>
+      <p>
+        Fehler darfst du ausbessern. Es muss aber <strong>zu erkennen sein, dass du etwas geändert hast</strong>. Das verlangt
+        der Bundesfinanzhof auf Papier genauso wie elektronisch.
+      </p>
+      <ul>
+        <li><strong>Auf Papier:</strong> Unser Rat: Streich den falschen Eintrag mit einer Linie durch, sodass er lesbar bleibt. Schreib den richtigen daneben, mit Datum und Kürzel.</li>
+        <li><strong>Tipp-Ex und Radiergummi:</strong> Lieber nicht. Beides nimmt weg, was vorher dastand. Ein Urteil eigens zu Tipp-Ex haben wir nicht gefunden.</li>
+        <li><strong>Elektronisch:</strong> Was geändert wurde, muss im Fahrtenbuch selbst zu sehen sein. Am besten stehen der alte Wert und der Zeitpunkt dabei.</li>
+      </ul>
+
       <h2 id="elektronisch">Elektronisch, Papier oder Excel?</h2>
       <p>
         Das klassische gebundene Fahrtenbuch aus Papier erfüllt die geschlossene Form von Natur aus — Seiten
@@ -362,7 +452,7 @@
       <p>
         <strong>Elektronische Fahrtenbücher sind anerkannt</strong> — allerdings nicht bedingungslos. Die
         Voraussetzung lautet: Nachträgliche Änderungen müssen <strong>technisch ausgeschlossen oder
-        zumindest dokumentiert</strong> sein. Spätere Korrekturen müssen im Fahrtenbuch selbst zu sehen sein, mit ursprünglichem Wert und Zeitpunkt. Ein Protokoll, das erst jemand anders heraussuchen muss, reicht nicht.
+        zumindest dokumentiert</strong> sein. Spätere Korrekturen müssen im Fahrtenbuch selbst zu sehen sein, am besten mit ursprünglichem Wert und Zeitpunkt. Ein Protokoll, das erst jemand anders heraussuchen muss, reicht nicht.
       </p>
       <p>
         Und genau hier fällt die verbreitetste Bastellösung durch: die <strong>Excel-Tabelle</strong>. Sie
@@ -399,12 +489,24 @@
         </p>
         <div class="cta">
           <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;referrer=utm_source%3Dtourdex-ratgeber%26utm_medium%3Dweb%26utm_campaign%3Dfahrtenbuch" target="_blank" rel="noopener">Bei Google Play laden</a>
-          <a class="btn btn-ghost" href="index.html">Mehr über TourDex</a>
+          <a class="btn btn-ghost" href="/">Mehr über TourDex</a>
         </div>
       </div>
 
       <h2 id="faq">Häufige Fragen</h2>
       <div class="faq">
+        <details>
+          <summary>Ist ein Fahrtenbuch Pflicht?</summary>
+          <p>Für die Steuer nicht. Du kannst stattdessen die 1-%-Regelung nutzen, wenn du den Wagen auch privat fährst und ihre Voraussetzungen erfüllt sind. Wer das Fahrtenbuch wählt, braucht zusätzlich Belege für alle Kosten des Fahrzeugs. Nach einem Verkehrsverstoß mit unbekanntem Fahrer kann die Behörde dem Halter außerdem ein eigenes Fahrtenbuch vorschreiben (§ 31a StVZO).</p>
+        </details>
+        <details>
+          <summary>Darf man im Fahrtenbuch Tipp-Ex verwenden?</summary>
+          <p>Besser nicht. Änderungen müssen deutlich als solche erkennbar sein, und Tipp-Ex nimmt weg, was vorher dastand. Unser Rat: Streich den falschen Eintrag so durch, dass er lesbar bleibt, und schreib den richtigen mit Datum und Kürzel daneben. Ein Urteil eigens zu Tipp-Ex haben wir nicht gefunden.</p>
+        </details>
+        <details>
+          <summary>Muss man das Fahrtenbuch das ganze Jahr führen?</summary>
+          <p>Ja, für die gesamte Zeit im Jahr, in der du das Fahrzeug nutzt. Ein Wechsel mitten im Jahr von der 1-%-Regelung zum Fahrtenbuch ist beim selben Fahrzeug nicht zulässig. Das hat der Bundesfinanzhof für Firmenwagen von Arbeitnehmern entschieden (VI R 35/12).</p>
+        </details>
         <details>
           <summary>Fahrtenbuch oder 1-%-Regelung — was lohnt sich?</summary>
           <p>Die 1-%-Regelung ist die pauschale Alternative: Der private Nutzungsanteil wird pauschal
@@ -418,7 +520,7 @@
         <details>
           <summary>Welche Angaben sind bei jeder Fahrt Pflicht?</summary>
           <p>Für jede betriebliche Fahrt gehören hinein: das Datum, der Kilometerstand zu Beginn und am Ende
-          der Fahrt, das Reiseziel — bei Umwegen zusätzlich die gefahrene Route —, der Zweck der Fahrt und
+          der Fahrt, Start und Ziel, bei Umwegen auch die gefahrene Route, der Zweck der Fahrt und
           der aufgesuchte Geschäftspartner. Für Privatfahrten genügen die Kilometerangaben; Ziel, Zweck und
           Geschäftspartner müssen dort nicht offengelegt werden.</p>
         </details>
@@ -433,7 +535,7 @@
         <details>
           <summary>Werden elektronische Fahrtenbücher anerkannt?</summary>
           <p>Ja, elektronische Fahrtenbücher sind anerkannt — allerdings unter einer Bedingung: Nachträgliche
-          Änderungen müssen technisch ausgeschlossen oder zumindest dokumentiert sein. Spätere Korrekturen müssen im Fahrtenbuch selbst zu sehen sein, mit ursprünglichem Wert und Zeitpunkt. Ein Protokoll, das erst jemand anders heraussuchen muss, reicht nicht.
+          Änderungen müssen technisch ausgeschlossen oder zumindest dokumentiert sein. Spätere Korrekturen müssen im Fahrtenbuch selbst zu sehen sein, am besten mit ursprünglichem Wert und Zeitpunkt. Ein Protokoll, das erst jemand anders heraussuchen muss, reicht nicht.
           Eine frei editierbare Datei ohne jede Änderungsspur erfüllt sie nicht.</p>
         </details>
         <details>
@@ -449,8 +551,10 @@
       <ul class="rg-quellen">
         <li><a href="https://www.gesetze-im-internet.de/estg/__6.html" rel="noopener">Einkommensteuergesetz, §&nbsp;6 (1-%-Regelung, betriebliche Nutzung über 50 Prozent, Fahrtenbuch)</a>, abgerufen am 24.12.2026</li>
         <li><a href="https://www.gesetze-im-internet.de/estg/__8.html" rel="noopener">Einkommensteuergesetz, §&nbsp;8 (Firmenwagen von Arbeitnehmern, Fahrten zur ersten Tätigkeitsstätte)</a>, abgerufen am 24.12.2026</li>
-        <li><a href="https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202450011/" rel="noopener">Bundesfinanzhof, 12.01.2024, VI B 37/23 (elektronisches Fahrtenbuch, Änderungen im Fahrtenbuch selbst sichtbar)</a>, abgerufen am 24.12.2026</li>
-        <li><a href="https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE201210116/" rel="noopener">Bundesfinanzhof, 01.03.2012, VI R 33/10 (Pflichtangaben, kleinere Mängel, Straßenname allein reicht nicht)</a>, abgerufen am 24.12.2026</li>
+        <li><a href="https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202450011/" rel="noopener">Bundesfinanzhof, 12.01.2024, VI B 37/23 (Änderungen müssen erkennbar sein, auf Papier und elektronisch)</a>, abgerufen am 24.12.2026</li>
+        <li><a href="https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE201210116/" rel="noopener">Bundesfinanzhof, 01.03.2012, VI R 33/10 (Pflichtangaben, Start und Ziel, Kürzel, Straßenname allein reicht nicht, kleinere Mängel)</a>, abgerufen am 24.12.2026</li>
+        <li><a href="https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE201410144/" rel="noopener">Bundesfinanzhof, 20.03.2014, VI R 35/12 (kein Wechsel zum Fahrtenbuch mitten im Jahr)</a>, abgerufen am 24.12.2026</li>
+        <li><a href="https://www.gesetze-im-internet.de/stvzo_2012/__31a.html" rel="noopener">Straßenverkehrs-Zulassungs-Ordnung, § 31a (Fahrtenbuchauflage)</a>, abgerufen am 24.12.2026</li>
         <li><a href="https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE201150608/" rel="noopener">Bundesfinanzhof, 12.07.2011, VI B 12/11 (lose Aufzeichnungen reichen nicht)</a>, abgerufen am 24.12.2026</li>
         <li><a href="https://www.ihk.de/lahn-dill/gruendung-foerderung-steuern/steuerinformationen/besteuerung-von-firmenwagen-4148272" rel="noopener">IHK Lahn-Dill (Pflichtangaben, Privatfahrten, Vermerk, Excel reicht nicht)</a>, abgerufen am 24.12.2026</li>
         <li><a href="https://www.ihk.de/nordwestfalen/wirtschaftsspiegel-online/standort-und-politik/elektronisches-fahrtenbuch-fuehren-6130818" rel="noopener">IHK Nord Westfalen (elektronisches Fahrtenbuch)</a>, abgerufen am 24.12.2026</li>
@@ -469,7 +573,7 @@
     <div class="wrap">
       <div class="foot-brand">TourDex</div>
       <div>
-        <a href="index.html">Start</a>
+        <a href="/">Start</a>
         <a href="ratgeber-fahrtenbuch.html">Ratgeber</a>
         <a href="datenschutz.html">Datenschutz</a>
         <a href="impressum.html">Impressum</a>
