@@ -1,15 +1,132 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>TourDex</title>
-<meta name="robots" content="noindex, follow" />
-<link rel="canonical" href="https://tourdex.dexware.app/" />
-<meta http-equiv="refresh" content="0; url=/" />
-<style>body { background: #0a1119; color: #f6f5f7; font-family: system-ui, sans-serif; padding: 48px 24px; } a { color: #8db8fb; }</style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Automatische rittenregistratie | TourDex</title>
+  <meta name="description" content="Automatische rittenregistratie: herkent ritten met gps, zakelijk of privé, PDF. Gratis: 10 ritten per maand." />
+  <meta name="theme-color" content="#0a1119" />
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
+  <link rel="canonical" href="https://tourdex.dexware.app/nl/" />
+  <link rel="alternate" hreflang="de" href="https://tourdex.dexware.app/" />
+  <link rel="alternate" hreflang="en" href="https://tourdex.dexware.app/en/" />
+  <link rel="alternate" hreflang="fr" href="https://tourdex.dexware.app/fr/" />
+  <link rel="alternate" hreflang="it" href="https://tourdex.dexware.app/it/" />
+  <link rel="alternate" hreflang="nl" href="https://tourdex.dexware.app/nl/" />
+  <link rel="alternate" hreflang="pl" href="https://tourdex.dexware.app/pl/" />
+  <link rel="alternate" hreflang="cs" href="https://tourdex.dexware.app/cs/" />
+  <link rel="alternate" hreflang="hu" href="https://tourdex.dexware.app/hu/" />
+  <link rel="alternate" hreflang="ro" href="https://tourdex.dexware.app/ro/" />
+  <link rel="alternate" hreflang="bg" href="https://tourdex.dexware.app/bg/" />
+  <link rel="alternate" hreflang="fi" href="https://tourdex.dexware.app/fi/" />
+  <link rel="alternate" hreflang="sv" href="https://tourdex.dexware.app/sv/" />
+  <link rel="alternate" hreflang="nb" href="https://tourdex.dexware.app/nb/" />
+  <link rel="alternate" hreflang="da" href="https://tourdex.dexware.app/da/" />
+  <link rel="alternate" hreflang="x-default" href="https://tourdex.dexware.app/en/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TourDex" />
+  <meta property="og:locale" content="nl_NL" />
+  <meta property="og:title" content="TourDex: rittenregistratie" />
+  <meta property="og:description" content="Automatische rittenregistratie: herkent ritten met gps, zakelijk of privé, PDF. Gratis: 10 ritten per maand." />
+  <meta property="og:url" content="https://tourdex.dexware.app/nl/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://tourdex.dexware.app/nl/#webpage","url":"https://tourdex.dexware.app/nl/","name":"TourDex: rittenregistratie","description":"Automatische rittenregistratie: herkent ritten met gps, zakelijk of privé, PDF. Gratis: 10 ritten per maand.","inLanguage":"nl","isPartOf":{"@type":"WebSite","url":"https://tourdex.dexware.app/","name":"TourDex"},"publisher":{"@type":"Organization","@id":"https://dexware.app/#organization","name":"Dexware","url":"https://dexware.app/"}},{"@type":"FAQPage","@id":"https://tourdex.dexware.app/nl/#faq","inLanguage":"nl","mainEntity":[{"@type":"Question","name":"Moet ik de app voor elke rit openen?","acceptedAnswer":{"@type":"Answer","text":"Nee. TourDex herkent je ritten op de achtergrond. Ontbreekt er een rit, dan voeg je die met de hand toe."}},{"@type":"Question","name":"Waarom is een rit niet vastgelegd?","acceptedAnswer":{"@type":"Answer","text":"Controleer twee instellingen op je telefoon: de locatietoegang voor TourDex moet op ‘Altijd toestaan’ staan en het batterijgebruik op ‘Onbeperkt’. De ontbrekende rit kun je met de hand toevoegen."}},{"@type":"Question","name":"Waar worden mijn ritten opgeslagen?","acceptedAnswer":{"@type":"Answer","text":"Op je telefoon. Maak je een account aan, dan worden ze ook opgeslagen in een datacenter in de EU (Frankfurt) en kun je ze op meerdere toestellen gebruiken."}},{"@type":"Question","name":"Accepteert de belastingdienst mijn rittenregistratie?","acceptedAnswer":{"@type":"Answer","text":"Dat hangt af van de regels in jouw land. TourDex helpt je om je ritten bij te houden, maar we kunnen niet beloven dat de belastingdienst ze accepteert. Vraag het bij twijfel aan je belastingadviseur."}},{"@type":"Question","name":"Hoe zeg ik Pro op?","acceptedAnswer":{"@type":"Answer","text":"Heb je Pro in de app gekocht, ga dan naar ‘Meer’ → ‘Abonnement beheren’. Heb je het in de browser gekocht, gebruik dan de pagina ‘Contracten hier opzeggen’."}}]}]}</script>
+  <link rel="preload" href="/assets/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+  <style>
+    @font-face{font-family:'Inter';src:url('/assets/inter-latin-var.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+    :root{--accent:#3B82F6;--knopf:#3371d6;--auf:#ffffff;--bg:#0a1119;--soft:#0d1621;--surface:#111c2a;--border:rgba(255,255,255,.085);--ink:#f6f5f7;--muted:#aab2bd;--link:#8db8fb;--wrap:1040px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--bg);color:var(--ink);font:400 16px/1.6 'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    a{color:var(--link);text-decoration:none}
+    a:hover{text-decoration:underline}
+    a:focus-visible,summary:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:6px}
+    .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+    .top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+    .top .wrap{display:flex;align-items:center;gap:24px;height:64px}
+    .brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;font-size:18px;letter-spacing:-.02em}
+    .brand:hover{text-decoration:none}
+    .brand img{border-radius:8px}
+    .brand .wm span{color:var(--link)}
+    .top .btn{margin-left:auto}
+    .btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 22px;border-radius:14px;font-weight:600;font-size:15.5px;background:var(--knopf);color:var(--auf)}
+    .btn:hover{text-decoration:none;filter:brightness(1.08)}
+    .btn.sm{height:44px;padding:0 16px;font-size:14px;border-radius:12px}
+    .btn svg{width:15px;height:15px;fill:currentColor}
+    .hero .wrap{padding-top:56px;padding-bottom:52px}
+    .kicker{display:block;font-size:14px;font-weight:600;color:var(--link);margin-bottom:14px}
+    h1{font-size:clamp(30px,4.4vw,48px);line-height:1.12;font-weight:700;letter-spacing:-.025em;max-width:820px;overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto}
+    .sub{margin-top:18px;font-size:18px;color:var(--muted);max-width:720px}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    section{padding:56px 0}
+    section.soft{background:var(--soft);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+    h2{font-size:clamp(23px,3vw,32px);line-height:1.2;font-weight:650;letter-spacing:-.02em;max-width:780px;overflow-wrap:anywhere}
+    .lead{margin-top:12px;font-size:17px;color:var(--muted);max-width:760px}
+    .karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:16px;margin-top:26px}
+    .karte{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px}
+    .karte h3{font-size:16.5px;font-weight:650;line-height:1.35;margin-bottom:6px;overflow-wrap:anywhere}
+    .karte h3 span{margin-right:8px}
+    .karte :is(p,ul){font-size:15px;color:var(--muted)}
+    .karte ul{padding-left:20px;margin:2px 0 8px}
+    .faq{margin-top:22px;max-width:860px;display:grid;gap:10px}
+    .faq details{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:0 18px}
+    .faq summary{cursor:pointer;font-weight:600;font-size:16px;padding:14px 0}
+    .faq details p{padding-bottom:14px;font-size:15px;color:var(--muted)}
+    .note{margin-top:22px;font-size:14px;color:var(--muted);max-width:860px}
+    footer{border-top:1px solid var(--border);padding:32px 0 44px;font-size:14px;color:var(--muted)}
+    footer .wrap{display:flex;flex-wrap:wrap;gap:18px 36px;justify-content:space-between}
+    footer nav{display:flex;flex-wrap:wrap;gap:0 20px}
+    footer nav :is(a,span){padding:8px 0}
+    footer a{color:var(--muted)}
+    footer a:hover{color:var(--ink)}
+    footer .langs{flex-basis:100%;gap:0 16px;padding-top:14px;border-top:1px solid var(--border)}
+    footer .langs span{color:var(--ink)}
+  </style>
 </head>
 <body>
-<p>Duitse versie openen: <a href="/">https://tourdex.dexware.app/</a></p>
+  <header class="top"><div class="wrap"><a class="brand" href="/nl/" aria-label="TourDex"><img src="/assets/apps/tourdex.webp" alt="" width="32" height="32" /><span class="wm">Tour<span>Dex</span></span></a><a class="btn sm" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;hl=nl&amp;referrer=utm_source%3Dtourdex-landing%26utm_medium%3Dweb%26utm_campaign%3Dnl-leiste" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div></header>
+
+  <main>
+    <div class="hero"><div class="wrap">
+      <span class="kicker">Automatische rittenregistratie</span>
+      <h1>TourDex: rittenregistratie</h1>
+      <p class="sub">TourDex houdt je rittenregistratie bij terwijl je rijdt: de app herkent je autoritten via gps op de achtergrond, zonder dat je voor elke rit op een knop hoeft te drukken. Aan het eind van de maand heb je een helder overzicht van al je ritten.</p>
+      <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;hl=nl&amp;referrer=utm_source%3Dtourdex-landing%26utm_medium%3Dweb%26utm_campaign%3Dnl-kopf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div>
+    </div></div>
+
+    <section id="features" class="soft"><div class="wrap">
+      <h2>Wat TourDex doet</h2>
+      <div class="karten"><div class="karte"><h3><span aria-hidden="true">🚗</span>Ritten automatisch herkend</h3><p>Instappen en wegrijden: TourDex legt vertrek, bestemming, tijd en afstand vast, ook als de app gesloten is. Een rit die ontbreekt voeg je met de hand toe.</p></div><div class="karte"><h3><span aria-hidden="true">✅</span>Met één tik ingedeeld</h3><p>Zakelijk, woon-werk of privé: TourDex stelt een categorie voor en jij bevestigt. Sla plekken op waar je vaak komt, zoals thuis, kantoor en klanten, dan worden de voorstellen beter.</p></div><div class="karte"><h3><span aria-hidden="true">🔢</span>Voertuigen en kilometerstand</h3><p>Gebruik meerdere voertuigen met kenteken. Vul de kilometerstand één keer in en TourDex telt die bij elke rit door. Blijkt bij je volgende stand dat er een rit ontbreekt, dan krijg je een melding.</p></div><div class="karte"><h3><span aria-hidden="true">📄</span>Rittenregistratie als PDF (Pro)</h3><p>Eén PDF per maand en voertuig: datum, tijden, vertrek, bestemming, doel, categorie, kilometerstand en afstand – als je wilt met je eigen logo en kleur. Voor je administratie, je werkgever of je boekhouder.</p></div><div class="karte"><h3><span aria-hidden="true">🔒</span>Wijzigingen blijven zichtbaar</h3><p>Pas je een rit later aan, dan noteert TourDex wat er is gewijzigd en wanneer, en dat staat ook in de PDF. Bevestigde ritten worden niet verwijderd, maar geannuleerd met een reden.</p></div><div class="karte"><h3><span aria-hidden="true">🛡</span>Je gegevens</h3><p>Zonder account blijven alle ritten op je toestel. Met een account kun je ze online bewaren en op meerdere toestellen gebruiken. Geen reclame en geen tracking door derden.</p></div><div class="karte"><h3><span aria-hidden="true">🌍</span>Je eigen taal</h3><p>De app is er in 14 talen.</p></div><div class="karte"><h3><span aria-hidden="true">📍</span>Locatie op de achtergrond</h3><p>TourDex gebruikt je locatie op de achtergrond om ritten automatisch te herkennen. Je kunt dit op elk moment uitzetten in de instellingen.</p></div></div>
+    </div></section>
+
+    <section id="pro"><div class="wrap">
+      <h2>Gratis en Pro</h2>
+      <p class="lead">Gratis: 10 ritten per maand. Pro: onbeperkt ritten en de rittenregistratie als PDF met je eigen logo – per maand of per jaar.</p>
+      <h2 style="margin-top:36px">Voor wie</h2>
+      <p class="lead">Zzp’ers, buitendienst, vakmensen en iedereen die zijn kilometers wil bijhouden.</p>
+      <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;hl=nl&amp;referrer=utm_source%3Dtourdex-landing%26utm_medium%3Dweb%26utm_campaign%3Dnl-abschluss" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div>
+    </div></section>
+
+    <section id="faq" class="soft"><div class="wrap">
+      <h2>Vragen over TourDex</h2>
+      <div class="faq"><details><summary>Moet ik de app voor elke rit openen?</summary><p>Nee. TourDex herkent je ritten op de achtergrond. Ontbreekt er een rit, dan voeg je die met de hand toe.</p></details><details><summary>Waarom is een rit niet vastgelegd?</summary><p>Controleer twee instellingen op je telefoon: de locatietoegang voor TourDex moet op ‘Altijd toestaan’ staan en het batterijgebruik op ‘Onbeperkt’. De ontbrekende rit kun je met de hand toevoegen.</p></details><details><summary>Waar worden mijn ritten opgeslagen?</summary><p>Op je telefoon. Maak je een account aan, dan worden ze ook opgeslagen in een datacenter in de EU (Frankfurt) en kun je ze op meerdere toestellen gebruiken.</p></details><details><summary>Accepteert de belastingdienst mijn rittenregistratie?</summary><p>Dat hangt af van de regels in jouw land. TourDex helpt je om je ritten bij te houden, maar we kunnen niet beloven dat de belastingdienst ze accepteert. Vraag het bij twijfel aan je belastingadviseur.</p></details><details><summary>Hoe zeg ik Pro op?</summary><p>Heb je Pro in de app gekocht, ga dan naar ‘Meer’ → ‘Abonnement beheren’. Heb je het in de browser gekocht, gebruik dan de pagina <a href="https://dexware.app/nl/kuendigen.html?app=tourdex">‘Contracten hier opzeggen’</a>.</p></details></div>
+    </div></section>
+
+    <section id="contact"><div class="wrap">
+      <h2>Contact en ondersteuning</h2>
+      <p class="lead">Alexander Pfalz, eenmanszaak<br />Hofsatz 29<br />7082 Donnerskirchen<br />Oostenrijk</p>
+      <p class="lead">Vragen? <a href="mailto:support@dexware.app?subject=TourDex">support@dexware.app</a></p>
+      <p class="note">Let op: TourDex is een hulpmiddel van Dexware en vervangt geen fiscaal of juridisch advies. Wat er in een rittenregistratie moet staan, verschilt per land en situatie – kijk na welke regels voor jou gelden. Voor een voorstel van de categorie gaan ritgegevens pas na je toestemming naar de AI-dienst Anthropic (VS).</p>
+    </div></section>
+  </main>
+
+  <footer><div class="wrap">
+    <div><a class="brand" href="/nl/" aria-label="TourDex"><img src="/assets/apps/tourdex.webp" alt="" width="32" height="32" loading="lazy" /><span class="wm">Tour<span>Dex</span></span></a><p style="margin-top:10px">© 2026 TourDex · <a href="https://dexware.app/">Dexware</a></p></div>
+    <nav aria-label="Juridisch"><a href="/nl/privacy.html">Privacyverklaring</a><a href="/nl/terms.html">Algemene voorwaarden</a><a href="/nl/imprint.html">Colofon</a><a href="/nl/delete-account.html">Account en gegevens verwijderen</a><a href="/nl/support.html">Hulp en contact</a><a href="https://dexware.app/nl/kuendigen.html?app=tourdex">Contracten hier opzeggen</a><a href="https://dexware.app/nl/widerrufen.html?app=tourdex">Contract herroepen</a></nav>
+    <nav class="langs" aria-label="Taal"><a href="/" hreflang="de" lang="de">Deutsch</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/it/" hreflang="it" lang="it">Italiano</a><span lang="nl" aria-current="page">Nederlands</span><a href="/pl/" hreflang="pl" lang="pl">Polski</a><a href="/cs/" hreflang="cs" lang="cs">Čeština</a><a href="/hu/" hreflang="hu" lang="hu">Magyar</a><a href="/ro/" hreflang="ro" lang="ro">Română</a><a href="/bg/" hreflang="bg" lang="bg">Български</a><a href="/fi/" hreflang="fi" lang="fi">Suomi</a><a href="/sv/" hreflang="sv" lang="sv">Svenska</a><a href="/nb/" hreflang="nb" lang="nb">Norsk bokmål</a><a href="/da/" hreflang="da" lang="da">Dansk</a></nav>
+  </div></footer>
 </body>
 </html>

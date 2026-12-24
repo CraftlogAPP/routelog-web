@@ -1,15 +1,130 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>TourDex</title>
-<meta name="robots" content="noindex, follow" />
-<link rel="canonical" href="https://tourdex.dexware.app/" />
-<meta http-equiv="refresh" content="0; url=/" />
-<style>body { background: #0a1119; color: #f6f5f7; font-family: system-ui, sans-serif; padding: 48px 24px; } a { color: #8db8fb; }</style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Automatyczny zapis przejazdów z GPS | TourDex</title>
+  <meta name="description" content="Automatyczny zapis przejazdów z GPS: służbowe i prywatne, kilometry, PDF. Za darmo: 10 przejazdów miesięcznie." />
+  <meta name="theme-color" content="#0a1119" />
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
+  <link rel="canonical" href="https://tourdex.dexware.app/pl/" />
+  <link rel="alternate" hreflang="de" href="https://tourdex.dexware.app/" />
+  <link rel="alternate" hreflang="en" href="https://tourdex.dexware.app/en/" />
+  <link rel="alternate" hreflang="fr" href="https://tourdex.dexware.app/fr/" />
+  <link rel="alternate" hreflang="it" href="https://tourdex.dexware.app/it/" />
+  <link rel="alternate" hreflang="nl" href="https://tourdex.dexware.app/nl/" />
+  <link rel="alternate" hreflang="pl" href="https://tourdex.dexware.app/pl/" />
+  <link rel="alternate" hreflang="cs" href="https://tourdex.dexware.app/cs/" />
+  <link rel="alternate" hreflang="hu" href="https://tourdex.dexware.app/hu/" />
+  <link rel="alternate" hreflang="ro" href="https://tourdex.dexware.app/ro/" />
+  <link rel="alternate" hreflang="bg" href="https://tourdex.dexware.app/bg/" />
+  <link rel="alternate" hreflang="fi" href="https://tourdex.dexware.app/fi/" />
+  <link rel="alternate" hreflang="sv" href="https://tourdex.dexware.app/sv/" />
+  <link rel="alternate" hreflang="nb" href="https://tourdex.dexware.app/nb/" />
+  <link rel="alternate" hreflang="da" href="https://tourdex.dexware.app/da/" />
+  <link rel="alternate" hreflang="x-default" href="https://tourdex.dexware.app/en/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TourDex" />
+  <meta property="og:locale" content="pl_PL" />
+  <meta property="og:title" content="TourDex: przejazdy i kilometry" />
+  <meta property="og:description" content="Automatyczny zapis przejazdów z GPS: służbowe i prywatne, kilometry, PDF. Za darmo: 10 przejazdów miesięcznie." />
+  <meta property="og:url" content="https://tourdex.dexware.app/pl/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://tourdex.dexware.app/pl/#webpage","url":"https://tourdex.dexware.app/pl/","name":"TourDex: przejazdy i kilometry","description":"Automatyczny zapis przejazdów z GPS: służbowe i prywatne, kilometry, PDF. Za darmo: 10 przejazdów miesięcznie.","inLanguage":"pl","isPartOf":{"@type":"WebSite","url":"https://tourdex.dexware.app/","name":"TourDex"},"publisher":{"@type":"Organization","@id":"https://dexware.app/#organization","name":"Dexware","url":"https://dexware.app/"}},{"@type":"FAQPage","@id":"https://tourdex.dexware.app/pl/#faq","inLanguage":"pl","mainEntity":[{"@type":"Question","name":"Czy muszę uruchamiać aplikację przed każdą jazdą?","acceptedAnswer":{"@type":"Answer","text":"Nie. TourDex rozpoznaje przejazdy w tle. Jeśli jakiegoś brakuje, możesz dodać go ręcznie."}},{"@type":"Question","name":"Dlaczego przejazd nie został zapisany?","acceptedAnswer":{"@type":"Answer","text":"Sprawdź dwa ustawienia telefonu: dostęp do lokalizacji dla TourDex musi być ustawiony na „Zawsze zezwalaj”, a użycie baterii na „Bez ograniczeń”. Brakujący przejazd możesz dodać ręcznie."}},{"@type":"Question","name":"Gdzie są zapisywane moje przejazdy?","acceptedAnswer":{"@type":"Answer","text":"Na twoim telefonie. Jeśli założysz konto, są zapisywane także w centrum danych w UE (Frankfurt) i możesz ich używać na kilku urządzeniach."}},{"@type":"Question","name":"Czy urząd skarbowy uzna mój dziennik przejazdów?","acceptedAnswer":{"@type":"Answer","text":"To zależy od przepisów w twoim kraju. TourDex pomaga zapisywać przejazdy, ale nie możemy obiecać, że urząd skarbowy je uzna. W razie wątpliwości zapytaj doradcę podatkowego."}},{"@type":"Question","name":"Jak wypowiedzieć Pro?","acceptedAnswer":{"@type":"Answer","text":"Jeśli Pro zostało kupione w aplikacji, przejdź do „Więcej” → „Zarządzaj subskrypcją”. Jeśli w przeglądarce, skorzystaj ze strony „Wypowiedz umowy tutaj”."}}]}]}</script>
+  <style>
+    :root{--accent:#3B82F6;--knopf:#3371d6;--auf:#ffffff;--bg:#0a1119;--soft:#0d1621;--surface:#111c2a;--border:rgba(255,255,255,.085);--ink:#f6f5f7;--muted:#aab2bd;--link:#8db8fb;--wrap:1040px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--bg);color:var(--ink);font:400 16px/1.6 system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    a{color:var(--link);text-decoration:none}
+    a:hover{text-decoration:underline}
+    a:focus-visible,summary:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:6px}
+    .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+    .top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+    .top .wrap{display:flex;align-items:center;gap:24px;height:64px}
+    .brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;font-size:18px;letter-spacing:-.02em}
+    .brand:hover{text-decoration:none}
+    .brand img{border-radius:8px}
+    .brand .wm span{color:var(--link)}
+    .top .btn{margin-left:auto}
+    .btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 22px;border-radius:14px;font-weight:600;font-size:15.5px;background:var(--knopf);color:var(--auf)}
+    .btn:hover{text-decoration:none;filter:brightness(1.08)}
+    .btn.sm{height:44px;padding:0 16px;font-size:14px;border-radius:12px}
+    .btn svg{width:15px;height:15px;fill:currentColor}
+    .hero .wrap{padding-top:56px;padding-bottom:52px}
+    .kicker{display:block;font-size:14px;font-weight:600;color:var(--link);margin-bottom:14px}
+    h1{font-size:clamp(30px,4.4vw,48px);line-height:1.12;font-weight:700;letter-spacing:-.025em;max-width:820px;overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto}
+    .sub{margin-top:18px;font-size:18px;color:var(--muted);max-width:720px}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    section{padding:56px 0}
+    section.soft{background:var(--soft);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+    h2{font-size:clamp(23px,3vw,32px);line-height:1.2;font-weight:650;letter-spacing:-.02em;max-width:780px;overflow-wrap:anywhere}
+    .lead{margin-top:12px;font-size:17px;color:var(--muted);max-width:760px}
+    .karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:16px;margin-top:26px}
+    .karte{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px}
+    .karte h3{font-size:16.5px;font-weight:650;line-height:1.35;margin-bottom:6px;overflow-wrap:anywhere}
+    .karte h3 span{margin-right:8px}
+    .karte :is(p,ul){font-size:15px;color:var(--muted)}
+    .karte ul{padding-left:20px;margin:2px 0 8px}
+    .faq{margin-top:22px;max-width:860px;display:grid;gap:10px}
+    .faq details{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:0 18px}
+    .faq summary{cursor:pointer;font-weight:600;font-size:16px;padding:14px 0}
+    .faq details p{padding-bottom:14px;font-size:15px;color:var(--muted)}
+    .note{margin-top:22px;font-size:14px;color:var(--muted);max-width:860px}
+    footer{border-top:1px solid var(--border);padding:32px 0 44px;font-size:14px;color:var(--muted)}
+    footer .wrap{display:flex;flex-wrap:wrap;gap:18px 36px;justify-content:space-between}
+    footer nav{display:flex;flex-wrap:wrap;gap:0 20px}
+    footer nav :is(a,span){padding:8px 0}
+    footer a{color:var(--muted)}
+    footer a:hover{color:var(--ink)}
+    footer .langs{flex-basis:100%;gap:0 16px;padding-top:14px;border-top:1px solid var(--border)}
+    footer .langs span{color:var(--ink)}
+  </style>
 </head>
 <body>
-<p>Otwórz wersję niemiecką: <a href="/">https://tourdex.dexware.app/</a></p>
+  <header class="top"><div class="wrap"><a class="brand" href="/pl/" aria-label="TourDex"><img src="/assets/apps/tourdex.webp" alt="" width="32" height="32" /><span class="wm">Tour<span>Dex</span></span></a><a class="btn sm" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;hl=pl&amp;referrer=utm_source%3Dtourdex-landing%26utm_medium%3Dweb%26utm_campaign%3Dpl-leiste" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div></header>
+
+  <main>
+    <div class="hero"><div class="wrap">
+      <span class="kicker">Automatyczny zapis przejazdów z GPS</span>
+      <h1>TourDex: przejazdy i kilometry</h1>
+      <p class="sub">TourDex zapisuje przejazdy, gdy prowadzisz: rozpoznaje jazdę samochodem przez GPS w tle, bez naciskania przycisku przed każdym wyjazdem. Na koniec miesiąca masz przejrzyste zestawienie wszystkich przejazdów.</p>
+      <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;hl=pl&amp;referrer=utm_source%3Dtourdex-landing%26utm_medium%3Dweb%26utm_campaign%3Dpl-kopf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div>
+    </div></div>
+
+    <section id="features" class="soft"><div class="wrap">
+      <h2>Co robi TourDex</h2>
+      <div class="karten"><div class="karte"><h3><span aria-hidden="true">🚗</span>Przejazdy rozpoznawane automatycznie</h3><p>Wsiadasz i ruszasz: TourDex zapisuje start, cel, godziny i dystans, nawet gdy aplikacja jest zamknięta. Brakujący przejazd dodasz ręcznie.</p></div><div class="karte"><h3><span aria-hidden="true">✅</span>Podział jednym dotknięciem</h3><p>Służbowy, dojazd do pracy albo prywatny: TourDex proponuje kategorię, a ty potwierdzasz. Zapisz częste miejsca, na przykład dom, biuro i klientów, a propozycje będą trafniejsze.</p></div><div class="karte"><h3><span aria-hidden="true">🔢</span>Pojazdy i licznik</h3><p>Możesz mieć kilka pojazdów z numerami rejestracyjnymi. Raz wpisujesz stan licznika, a TourDex prowadzi go dalej z każdym przejazdem. Jeśli kolejny odczyt pokaże, że brakuje przejazdu, zobaczysz podpowiedź.</p></div><div class="karte"><h3><span aria-hidden="true">📄</span>Lista przejazdów w PDF (Pro)</h3><p>Jeden PDF na miesiąc i pojazd: data, godziny, start, cel, powód, kategoria, stan licznika i dystans – jeśli chcesz, z własnym logo i kolorem. Do własnych notatek, dla pracodawcy lub księgowości.</p></div><div class="karte"><h3><span aria-hidden="true">🔒</span>Zmiany pozostają widoczne</h3><p>Gdy później zmienisz przejazd, TourDex zapisuje, co i kiedy zmieniono, a PDF to pokazuje. Potwierdzonych przejazdów się nie usuwa, tylko anuluje z podaniem powodu.</p></div><div class="karte"><h3><span aria-hidden="true">🛡</span>Twoje dane</h3><p>Bez konta wszystkie przejazdy zostają na twoim urządzeniu. Z kontem możesz je zapisać online i używać na kilku urządzeniach. Bez reklam i bez śledzenia przez inne firmy.</p></div><div class="karte"><h3><span aria-hidden="true">🌍</span>Twój język</h3><p>Aplikacja działa w 14 językach.</p></div><div class="karte"><h3><span aria-hidden="true">📍</span>Lokalizacja w tle</h3><p>TourDex używa lokalizacji w tle, aby automatycznie rozpoznawać przejazdy. W każdej chwili możesz to wyłączyć w ustawieniach.</p></div></div>
+    </div></section>
+
+    <section id="pro"><div class="wrap">
+      <h2>Za darmo i Pro</h2>
+      <p class="lead">Za darmo: 10 przejazdów miesięcznie. Pro: przejazdy bez limitu i lista w PDF z własnym logo – miesięcznie lub rocznie.</p>
+      <h2 style="margin-top:36px">Dla kogo</h2>
+      <p class="lead">Samozatrudnieni, przedstawiciele handlowi, rzemieślnicy i wszyscy, którzy chcą wiedzieć, ile i dokąd jeżdżą.</p>
+      <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;hl=pl&amp;referrer=utm_source%3Dtourdex-landing%26utm_medium%3Dweb%26utm_campaign%3Dpl-abschluss" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div>
+    </div></section>
+
+    <section id="faq" class="soft"><div class="wrap">
+      <h2>Pytania o TourDex</h2>
+      <div class="faq"><details><summary>Czy muszę uruchamiać aplikację przed każdą jazdą?</summary><p>Nie. TourDex rozpoznaje przejazdy w tle. Jeśli jakiegoś brakuje, możesz dodać go ręcznie.</p></details><details><summary>Dlaczego przejazd nie został zapisany?</summary><p>Sprawdź dwa ustawienia telefonu: dostęp do lokalizacji dla TourDex musi być ustawiony na „Zawsze zezwalaj”, a użycie baterii na „Bez ograniczeń”. Brakujący przejazd możesz dodać ręcznie.</p></details><details><summary>Gdzie są zapisywane moje przejazdy?</summary><p>Na twoim telefonie. Jeśli założysz konto, są zapisywane także w centrum danych w UE (Frankfurt) i możesz ich używać na kilku urządzeniach.</p></details><details><summary>Czy urząd skarbowy uzna mój dziennik przejazdów?</summary><p>To zależy od przepisów w twoim kraju. TourDex pomaga zapisywać przejazdy, ale nie możemy obiecać, że urząd skarbowy je uzna. W razie wątpliwości zapytaj doradcę podatkowego.</p></details><details><summary>Jak wypowiedzieć Pro?</summary><p>Jeśli Pro zostało kupione w aplikacji, przejdź do „Więcej” → „Zarządzaj subskrypcją”. Jeśli w przeglądarce, skorzystaj ze strony <a href="https://dexware.app/pl/kuendigen.html?app=tourdex">„Wypowiedz umowy tutaj”</a>.</p></details></div>
+    </div></section>
+
+    <section id="contact"><div class="wrap">
+      <h2>Kontakt i pomoc</h2>
+      <p class="lead">Alexander Pfalz, jednoosobowa działalność gospodarcza<br />Hofsatz 29<br />7082 Donnerskirchen<br />Austria</p>
+      <p class="lead">Pytania? <a href="mailto:support@dexware.app?subject=TourDex">support@dexware.app</a></p>
+      <p class="note">Uwaga: TourDex to narzędzie firmy Dexware i nie zastępuje porady podatkowej ani prawnej. Zapis w aplikacji nie zastępuje ewidencji przebiegu pojazdu do celów VAT – sprawdź, jakie zasady obowiązują w twoim przypadku. Aby zaproponować kategorię, dane przejazdu trafiają do usługi AI Anthropic (USA) dopiero po wyrażeniu zgody.</p>
+    </div></section>
+  </main>
+
+  <footer><div class="wrap">
+    <div><a class="brand" href="/pl/" aria-label="TourDex"><img src="/assets/apps/tourdex.webp" alt="" width="32" height="32" loading="lazy" /><span class="wm">Tour<span>Dex</span></span></a><p style="margin-top:10px">© 2026 TourDex · <a href="https://dexware.app/">Dexware</a></p></div>
+    <nav aria-label="Informacje prawne"><a href="/pl/privacy.html">Polityka prywatności</a><a href="/pl/terms.html">Regulamin</a><a href="/pl/imprint.html">Nota prawna</a><a href="/pl/delete-account.html">Usuń konto i dane</a><a href="/pl/support.html">Pomoc i kontakt</a><a href="https://dexware.app/pl/kuendigen.html?app=tourdex">Wypowiedz umowy tutaj</a><a href="https://dexware.app/pl/widerrufen.html?app=tourdex">Odstąp od umowy</a></nav>
+    <nav class="langs" aria-label="Język"><a href="/" hreflang="de" lang="de">Deutsch</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a><span lang="pl" aria-current="page">Polski</span><a href="/cs/" hreflang="cs" lang="cs">Čeština</a><a href="/hu/" hreflang="hu" lang="hu">Magyar</a><a href="/ro/" hreflang="ro" lang="ro">Română</a><a href="/bg/" hreflang="bg" lang="bg">Български</a><a href="/fi/" hreflang="fi" lang="fi">Suomi</a><a href="/sv/" hreflang="sv" lang="sv">Svenska</a><a href="/nb/" hreflang="nb" lang="nb">Norsk bokmål</a><a href="/da/" hreflang="da" lang="da">Dansk</a></nav>
+  </div></footer>
 </body>
 </html>

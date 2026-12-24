@@ -1,15 +1,132 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>TourDex</title>
-<meta name="robots" content="noindex, follow" />
-<link rel="canonical" href="https://tourdex.dexware.app/" />
-<meta http-equiv="refresh" content="0; url=/" />
-<style>body { background: #0a1119; color: #f6f5f7; font-family: system-ui, sans-serif; padding: 48px 24px; } a { color: #8db8fb; }</style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Automatic mileage log | TourDex</title>
+  <meta name="description" content="Automatic mileage log: detects your trips by GPS, business or private, PDF. Free: 10 trips per month." />
+  <meta name="theme-color" content="#0a1119" />
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
+  <link rel="canonical" href="https://tourdex.dexware.app/en/" />
+  <link rel="alternate" hreflang="de" href="https://tourdex.dexware.app/" />
+  <link rel="alternate" hreflang="en" href="https://tourdex.dexware.app/en/" />
+  <link rel="alternate" hreflang="fr" href="https://tourdex.dexware.app/fr/" />
+  <link rel="alternate" hreflang="it" href="https://tourdex.dexware.app/it/" />
+  <link rel="alternate" hreflang="nl" href="https://tourdex.dexware.app/nl/" />
+  <link rel="alternate" hreflang="pl" href="https://tourdex.dexware.app/pl/" />
+  <link rel="alternate" hreflang="cs" href="https://tourdex.dexware.app/cs/" />
+  <link rel="alternate" hreflang="hu" href="https://tourdex.dexware.app/hu/" />
+  <link rel="alternate" hreflang="ro" href="https://tourdex.dexware.app/ro/" />
+  <link rel="alternate" hreflang="bg" href="https://tourdex.dexware.app/bg/" />
+  <link rel="alternate" hreflang="fi" href="https://tourdex.dexware.app/fi/" />
+  <link rel="alternate" hreflang="sv" href="https://tourdex.dexware.app/sv/" />
+  <link rel="alternate" hreflang="nb" href="https://tourdex.dexware.app/nb/" />
+  <link rel="alternate" hreflang="da" href="https://tourdex.dexware.app/da/" />
+  <link rel="alternate" hreflang="x-default" href="https://tourdex.dexware.app/en/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TourDex" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:title" content="TourDex: Mileage Log &amp; Tracker" />
+  <meta property="og:description" content="Automatic mileage log: detects your trips by GPS, business or private, PDF. Free: 10 trips per month." />
+  <meta property="og:url" content="https://tourdex.dexware.app/en/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://tourdex.dexware.app/en/#webpage","url":"https://tourdex.dexware.app/en/","name":"TourDex: Mileage Log & Tracker","description":"Automatic mileage log: detects your trips by GPS, business or private, PDF. Free: 10 trips per month.","inLanguage":"en","isPartOf":{"@type":"WebSite","url":"https://tourdex.dexware.app/","name":"TourDex"},"publisher":{"@type":"Organization","@id":"https://dexware.app/#organization","name":"Dexware","url":"https://dexware.app/"}},{"@type":"FAQPage","@id":"https://tourdex.dexware.app/en/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Do I have to start the app before every drive?","acceptedAnswer":{"@type":"Answer","text":"No. TourDex detects your trips in the background. If a trip is missing, you can add it by hand."}},{"@type":"Question","name":"Why was a trip not recorded?","acceptedAnswer":{"@type":"Answer","text":"Check two settings on your phone: location access for TourDex must be set to “Allow all the time”, and battery usage to “Unrestricted”. You can add the missing trip by hand."}},{"@type":"Question","name":"Where are my trips stored?","acceptedAnswer":{"@type":"Answer","text":"On your phone. If you create an account, they are also stored in a data center in the EU (Frankfurt), so you can use them on several devices."}},{"@type":"Question","name":"Will the tax office accept my mileage log?","acceptedAnswer":{"@type":"Answer","text":"That depends on the rules in your country. TourDex helps you record your trips, but we can’t promise that the tax office will accept them. If in doubt, ask a tax adviser."}},{"@type":"Question","name":"How do I cancel Pro?","acceptedAnswer":{"@type":"Answer","text":"If you bought Pro in the app, go to “More” → “Manage subscription”. If you bought it in the browser, use the page “Cancel contracts here”."}}]}]}</script>
+  <link rel="preload" href="/assets/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+  <style>
+    @font-face{font-family:'Inter';src:url('/assets/inter-latin-var.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+    :root{--accent:#3B82F6;--knopf:#3371d6;--auf:#ffffff;--bg:#0a1119;--soft:#0d1621;--surface:#111c2a;--border:rgba(255,255,255,.085);--ink:#f6f5f7;--muted:#aab2bd;--link:#8db8fb;--wrap:1040px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--bg);color:var(--ink);font:400 16px/1.6 'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    a{color:var(--link);text-decoration:none}
+    a:hover{text-decoration:underline}
+    a:focus-visible,summary:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:6px}
+    .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+    .top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+    .top .wrap{display:flex;align-items:center;gap:24px;height:64px}
+    .brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;font-size:18px;letter-spacing:-.02em}
+    .brand:hover{text-decoration:none}
+    .brand img{border-radius:8px}
+    .brand .wm span{color:var(--link)}
+    .top .btn{margin-left:auto}
+    .btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 22px;border-radius:14px;font-weight:600;font-size:15.5px;background:var(--knopf);color:var(--auf)}
+    .btn:hover{text-decoration:none;filter:brightness(1.08)}
+    .btn.sm{height:44px;padding:0 16px;font-size:14px;border-radius:12px}
+    .btn svg{width:15px;height:15px;fill:currentColor}
+    .hero .wrap{padding-top:56px;padding-bottom:52px}
+    .kicker{display:block;font-size:14px;font-weight:600;color:var(--link);margin-bottom:14px}
+    h1{font-size:clamp(30px,4.4vw,48px);line-height:1.12;font-weight:700;letter-spacing:-.025em;max-width:820px;overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto}
+    .sub{margin-top:18px;font-size:18px;color:var(--muted);max-width:720px}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    section{padding:56px 0}
+    section.soft{background:var(--soft);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+    h2{font-size:clamp(23px,3vw,32px);line-height:1.2;font-weight:650;letter-spacing:-.02em;max-width:780px;overflow-wrap:anywhere}
+    .lead{margin-top:12px;font-size:17px;color:var(--muted);max-width:760px}
+    .karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:16px;margin-top:26px}
+    .karte{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px}
+    .karte h3{font-size:16.5px;font-weight:650;line-height:1.35;margin-bottom:6px;overflow-wrap:anywhere}
+    .karte h3 span{margin-right:8px}
+    .karte :is(p,ul){font-size:15px;color:var(--muted)}
+    .karte ul{padding-left:20px;margin:2px 0 8px}
+    .faq{margin-top:22px;max-width:860px;display:grid;gap:10px}
+    .faq details{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:0 18px}
+    .faq summary{cursor:pointer;font-weight:600;font-size:16px;padding:14px 0}
+    .faq details p{padding-bottom:14px;font-size:15px;color:var(--muted)}
+    .note{margin-top:22px;font-size:14px;color:var(--muted);max-width:860px}
+    footer{border-top:1px solid var(--border);padding:32px 0 44px;font-size:14px;color:var(--muted)}
+    footer .wrap{display:flex;flex-wrap:wrap;gap:18px 36px;justify-content:space-between}
+    footer nav{display:flex;flex-wrap:wrap;gap:0 20px}
+    footer nav :is(a,span){padding:8px 0}
+    footer a{color:var(--muted)}
+    footer a:hover{color:var(--ink)}
+    footer .langs{flex-basis:100%;gap:0 16px;padding-top:14px;border-top:1px solid var(--border)}
+    footer .langs span{color:var(--ink)}
+  </style>
 </head>
 <body>
-<p>Open the German version: <a href="/">https://tourdex.dexware.app/</a></p>
+  <header class="top"><div class="wrap"><a class="brand" href="/en/" aria-label="TourDex"><img src="/assets/apps/tourdex.webp" alt="" width="32" height="32" /><span class="wm">Tour<span>Dex</span></span></a><a class="btn sm" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;hl=en&amp;referrer=utm_source%3Dtourdex-landing%26utm_medium%3Dweb%26utm_campaign%3Den-leiste" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div></header>
+
+  <main>
+    <div class="hero"><div class="wrap">
+      <span class="kicker">Automatic mileage log</span>
+      <h1>TourDex: Mileage Log &amp; Tracker</h1>
+      <p class="sub">TourDex keeps your mileage log while you drive: it detects your car trips by GPS in the background – no button to press before every drive. At the end of the month you have a clear overview of all your trips.</p>
+      <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;hl=en&amp;referrer=utm_source%3Dtourdex-landing%26utm_medium%3Dweb%26utm_campaign%3Den-kopf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div>
+    </div></div>
+
+    <section id="features" class="soft"><div class="wrap">
+      <h2>What TourDex does</h2>
+      <div class="karten"><div class="karte"><h3><span aria-hidden="true">🚗</span>Trips detected automatically</h3><p>Get in and drive off: TourDex records start, destination, time and distance, even when the app is closed. Missing trips can be added by hand.</p></div><div class="karte"><h3><span aria-hidden="true">✅</span>Sorted with one tap</h3><p>Business, commute or private: TourDex suggests a category and you confirm it. Save places you visit often, such as home, office and clients, and the suggestions get better.</p></div><div class="karte"><h3><span aria-hidden="true">🔢</span>Vehicles and odometer</h3><p>Use several vehicles with their number plates. Enter the odometer reading once and TourDex carries it forward with every trip. If your next reading shows that a trip is missing, you get a hint.</p></div><div class="karte"><h3><span aria-hidden="true">📄</span>Mileage log as a PDF (Pro)</h3><p>One PDF per month and vehicle: date, times, start, destination, purpose, category, odometer and distance – with your own logo and colour if you like. For your records, your employer or your accountant.</p></div><div class="karte"><h3><span aria-hidden="true">🔒</span>Changes stay traceable</h3><p>If you edit a trip later, TourDex notes what was changed and when, and the PDF lists it. Confirmed trips are not deleted but cancelled with a reason.</p></div><div class="karte"><h3><span aria-hidden="true">🛡</span>Your data</h3><p>Without an account, all trips stay on your device. With an account you can back them up and use them on several devices. No ads and no third-party tracking.</p></div><div class="karte"><h3><span aria-hidden="true">🌍</span>Your language</h3><p>The app is available in 14 languages.</p></div><div class="karte"><h3><span aria-hidden="true">📍</span>Location in the background</h3><p>TourDex uses your location in the background to detect trips automatically. You can turn this off at any time in the settings.</p></div></div>
+    </div></section>
+
+    <section id="pro"><div class="wrap">
+      <h2>Free and Pro</h2>
+      <p class="lead">Free: 10 trips per month. Pro: unlimited trips, the mileage log as a PDF and your own logo on it – monthly or yearly.</p>
+      <h2 style="margin-top:36px">For whom</h2>
+      <p class="lead">Self-employed people, field staff, tradespeople and anyone who wants to keep track of their drives.</p>
+      <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;hl=en&amp;referrer=utm_source%3Dtourdex-landing%26utm_medium%3Dweb%26utm_campaign%3Den-abschluss" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div>
+    </div></section>
+
+    <section id="faq" class="soft"><div class="wrap">
+      <h2>Questions about TourDex</h2>
+      <div class="faq"><details><summary>Do I have to start the app before every drive?</summary><p>No. TourDex detects your trips in the background. If a trip is missing, you can add it by hand.</p></details><details><summary>Why was a trip not recorded?</summary><p>Check two settings on your phone: location access for TourDex must be set to “Allow all the time”, and battery usage to “Unrestricted”. You can add the missing trip by hand.</p></details><details><summary>Where are my trips stored?</summary><p>On your phone. If you create an account, they are also stored in a data center in the EU (Frankfurt), so you can use them on several devices.</p></details><details><summary>Will the tax office accept my mileage log?</summary><p>That depends on the rules in your country. TourDex helps you record your trips, but we can’t promise that the tax office will accept them. If in doubt, ask a tax adviser.</p></details><details><summary>How do I cancel Pro?</summary><p>If you bought Pro in the app, go to “More” → “Manage subscription”. If you bought it in the browser, use the page <a href="https://dexware.app/en/kuendigen.html?app=tourdex">“Cancel contracts here”</a>.</p></details></div>
+    </div></section>
+
+    <section id="contact"><div class="wrap">
+      <h2>Contact and support</h2>
+      <p class="lead">Alexander Pfalz, sole proprietorship<br />Hofsatz 29<br />7082 Donnerskirchen<br />Austria</p>
+      <p class="lead">Questions? <a href="mailto:support@dexware.app?subject=TourDex">support@dexware.app</a></p>
+      <p class="note">Note: TourDex is a tool by Dexware and does not replace tax or legal advice. What a mileage log has to contain differs from country to country – please check the rules that apply to you. For category suggestions, trip data goes to the AI service Anthropic (USA) only after you have agreed.</p>
+    </div></section>
+  </main>
+
+  <footer><div class="wrap">
+    <div><a class="brand" href="/en/" aria-label="TourDex"><img src="/assets/apps/tourdex.webp" alt="" width="32" height="32" loading="lazy" /><span class="wm">Tour<span>Dex</span></span></a><p style="margin-top:10px">© 2026 TourDex · <a href="https://dexware.app/">Dexware</a></p></div>
+    <nav aria-label="Legal"><a href="/en/privacy.html">Privacy Policy</a><a href="/en/terms.html">Terms and Conditions</a><a href="/en/imprint.html">Imprint</a><a href="/en/delete-account.html">Delete account and data</a><a href="/en/support.html">Help and contact</a><a href="https://dexware.app/en/kuendigen.html?app=tourdex">Cancel contracts here</a><a href="https://dexware.app/en/widerrufen.html?app=tourdex">Withdraw from contract</a></nav>
+    <nav class="langs" aria-label="Language"><a href="/" hreflang="de" lang="de">Deutsch</a><span lang="en" aria-current="page">English</span><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/" hreflang="pl" lang="pl">Polski</a><a href="/cs/" hreflang="cs" lang="cs">Čeština</a><a href="/hu/" hreflang="hu" lang="hu">Magyar</a><a href="/ro/" hreflang="ro" lang="ro">Română</a><a href="/bg/" hreflang="bg" lang="bg">Български</a><a href="/fi/" hreflang="fi" lang="fi">Suomi</a><a href="/sv/" hreflang="sv" lang="sv">Svenska</a><a href="/nb/" hreflang="nb" lang="nb">Norsk bokmål</a><a href="/da/" hreflang="da" lang="da">Dansk</a></nav>
+  </div></footer>
 </body>
 </html>

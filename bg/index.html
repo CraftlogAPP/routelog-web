@@ -1,15 +1,130 @@
 <!DOCTYPE html>
 <html lang="bg">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>TourDex</title>
-<meta name="robots" content="noindex, follow" />
-<link rel="canonical" href="https://tourdex.dexware.app/" />
-<meta http-equiv="refresh" content="0; url=/" />
-<style>body { background: #0a1119; color: #f6f5f7; font-family: system-ui, sans-serif; padding: 48px 24px; } a { color: #8db8fb; }</style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Автоматичен дневник на автомобила | TourDex</title>
+  <meta name="description" content="Автоматичен дневник на автомобила: разпознава пътуванията с GPS, PDF. Безплатно: 10 пътувания на месец." />
+  <meta name="theme-color" content="#0a1119" />
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
+  <link rel="canonical" href="https://tourdex.dexware.app/bg/" />
+  <link rel="alternate" hreflang="de" href="https://tourdex.dexware.app/" />
+  <link rel="alternate" hreflang="en" href="https://tourdex.dexware.app/en/" />
+  <link rel="alternate" hreflang="fr" href="https://tourdex.dexware.app/fr/" />
+  <link rel="alternate" hreflang="it" href="https://tourdex.dexware.app/it/" />
+  <link rel="alternate" hreflang="nl" href="https://tourdex.dexware.app/nl/" />
+  <link rel="alternate" hreflang="pl" href="https://tourdex.dexware.app/pl/" />
+  <link rel="alternate" hreflang="cs" href="https://tourdex.dexware.app/cs/" />
+  <link rel="alternate" hreflang="hu" href="https://tourdex.dexware.app/hu/" />
+  <link rel="alternate" hreflang="ro" href="https://tourdex.dexware.app/ro/" />
+  <link rel="alternate" hreflang="bg" href="https://tourdex.dexware.app/bg/" />
+  <link rel="alternate" hreflang="fi" href="https://tourdex.dexware.app/fi/" />
+  <link rel="alternate" hreflang="sv" href="https://tourdex.dexware.app/sv/" />
+  <link rel="alternate" hreflang="nb" href="https://tourdex.dexware.app/nb/" />
+  <link rel="alternate" hreflang="da" href="https://tourdex.dexware.app/da/" />
+  <link rel="alternate" hreflang="x-default" href="https://tourdex.dexware.app/en/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TourDex" />
+  <meta property="og:locale" content="bg_BG" />
+  <meta property="og:title" content="TourDex: километри и пътувания" />
+  <meta property="og:description" content="Автоматичен дневник на автомобила: разпознава пътуванията с GPS, PDF. Безплатно: 10 пътувания на месец." />
+  <meta property="og:url" content="https://tourdex.dexware.app/bg/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://tourdex.dexware.app/bg/#webpage","url":"https://tourdex.dexware.app/bg/","name":"TourDex: километри и пътувания","description":"Автоматичен дневник на автомобила: разпознава пътуванията с GPS, PDF. Безплатно: 10 пътувания на месец.","inLanguage":"bg","isPartOf":{"@type":"WebSite","url":"https://tourdex.dexware.app/","name":"TourDex"},"publisher":{"@type":"Organization","@id":"https://dexware.app/#organization","name":"Dexware","url":"https://dexware.app/"}},{"@type":"FAQPage","@id":"https://tourdex.dexware.app/bg/#faq","inLanguage":"bg","mainEntity":[{"@type":"Question","name":"Трябва ли да пускам приложението преди всяко пътуване?","acceptedAnswer":{"@type":"Answer","text":"Не. TourDex разпознава пътуванията във фонов режим. Ако някое липсва, може да го добавите ръчно."}},{"@type":"Question","name":"Защо едно пътуване не е записано?","acceptedAnswer":{"@type":"Answer","text":"Проверете две настройки на телефона: достъпът до местоположението за TourDex трябва да е „Разрешаване във всички случаи“, а използването на батерията – „Неограничено“. Липсващото пътуване може да добавите ръчно."}},{"@type":"Question","name":"Къде се съхраняват пътуванията ми?","acceptedAnswer":{"@type":"Answer","text":"На телефона ви. Ако създадете профил, те се съхраняват и в център за данни в ЕС (Франкфурт) и може да ги ползвате на няколко устройства."}},{"@type":"Question","name":"Ще приеме ли данъчната служба дневника ми?","acceptedAnswer":{"@type":"Answer","text":"Това зависи от правилата във вашата държава. TourDex ви помага да записвате пътуванията, но не можем да обещаем, че данъчната служба ще ги приеме. При съмнение попитайте счетоводителя си."}},{"@type":"Question","name":"Как да прекратя Pro?","acceptedAnswer":{"@type":"Answer","text":"Ако сте купили Pro в приложението, отворете „Още“ → „Управление на абонамента“. Ако сте го купили в браузъра, използвайте страницата „Прекратете договорите тук“."}}]}]}</script>
+  <style>
+    :root{--accent:#3B82F6;--knopf:#3371d6;--auf:#ffffff;--bg:#0a1119;--soft:#0d1621;--surface:#111c2a;--border:rgba(255,255,255,.085);--ink:#f6f5f7;--muted:#aab2bd;--link:#8db8fb;--wrap:1040px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--bg);color:var(--ink);font:400 16px/1.6 system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    a{color:var(--link);text-decoration:none}
+    a:hover{text-decoration:underline}
+    a:focus-visible,summary:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:6px}
+    .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+    .top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+    .top .wrap{display:flex;align-items:center;gap:24px;height:64px}
+    .brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;font-size:18px;letter-spacing:-.02em}
+    .brand:hover{text-decoration:none}
+    .brand img{border-radius:8px}
+    .brand .wm span{color:var(--link)}
+    .top .btn{margin-left:auto}
+    .btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 22px;border-radius:14px;font-weight:600;font-size:15.5px;background:var(--knopf);color:var(--auf)}
+    .btn:hover{text-decoration:none;filter:brightness(1.08)}
+    .btn.sm{height:44px;padding:0 16px;font-size:14px;border-radius:12px}
+    .btn svg{width:15px;height:15px;fill:currentColor}
+    .hero .wrap{padding-top:56px;padding-bottom:52px}
+    .kicker{display:block;font-size:14px;font-weight:600;color:var(--link);margin-bottom:14px}
+    h1{font-size:clamp(30px,4.4vw,48px);line-height:1.12;font-weight:700;letter-spacing:-.025em;max-width:820px;overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto}
+    .sub{margin-top:18px;font-size:18px;color:var(--muted);max-width:720px}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    section{padding:56px 0}
+    section.soft{background:var(--soft);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+    h2{font-size:clamp(23px,3vw,32px);line-height:1.2;font-weight:650;letter-spacing:-.02em;max-width:780px;overflow-wrap:anywhere}
+    .lead{margin-top:12px;font-size:17px;color:var(--muted);max-width:760px}
+    .karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:16px;margin-top:26px}
+    .karte{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px}
+    .karte h3{font-size:16.5px;font-weight:650;line-height:1.35;margin-bottom:6px;overflow-wrap:anywhere}
+    .karte h3 span{margin-right:8px}
+    .karte :is(p,ul){font-size:15px;color:var(--muted)}
+    .karte ul{padding-left:20px;margin:2px 0 8px}
+    .faq{margin-top:22px;max-width:860px;display:grid;gap:10px}
+    .faq details{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:0 18px}
+    .faq summary{cursor:pointer;font-weight:600;font-size:16px;padding:14px 0}
+    .faq details p{padding-bottom:14px;font-size:15px;color:var(--muted)}
+    .note{margin-top:22px;font-size:14px;color:var(--muted);max-width:860px}
+    footer{border-top:1px solid var(--border);padding:32px 0 44px;font-size:14px;color:var(--muted)}
+    footer .wrap{display:flex;flex-wrap:wrap;gap:18px 36px;justify-content:space-between}
+    footer nav{display:flex;flex-wrap:wrap;gap:0 20px}
+    footer nav :is(a,span){padding:8px 0}
+    footer a{color:var(--muted)}
+    footer a:hover{color:var(--ink)}
+    footer .langs{flex-basis:100%;gap:0 16px;padding-top:14px;border-top:1px solid var(--border)}
+    footer .langs span{color:var(--ink)}
+  </style>
 </head>
 <body>
-<p>Отворете немската версия: <a href="/">https://tourdex.dexware.app/</a></p>
+  <header class="top"><div class="wrap"><a class="brand" href="/bg/" aria-label="TourDex"><img src="/assets/apps/tourdex.webp" alt="" width="32" height="32" /><span class="wm">Tour<span>Dex</span></span></a><a class="btn sm" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;hl=bg&amp;referrer=utm_source%3Dtourdex-landing%26utm_medium%3Dweb%26utm_campaign%3Dbg-leiste" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div></header>
+
+  <main>
+    <div class="hero"><div class="wrap">
+      <span class="kicker">Автоматичен дневник на автомобила</span>
+      <h1>TourDex: километри и пътувания</h1>
+      <p class="sub">TourDex записва пътуванията, докато шофирате: разпознава ги чрез GPS във фонов режим, без да натискате бутон преди всяко тръгване. В края на месеца имате ясен преглед на всички пътувания.</p>
+      <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;hl=bg&amp;referrer=utm_source%3Dtourdex-landing%26utm_medium%3Dweb%26utm_campaign%3Dbg-kopf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div>
+    </div></div>
+
+    <section id="features" class="soft"><div class="wrap">
+      <h2>Какво прави TourDex</h2>
+      <div class="karten"><div class="karte"><h3><span aria-hidden="true">🚗</span>Пътуванията се разпознават сами</h3><p>Качвате се и потегляте: TourDex записва начало, цел, часове и разстояние, дори когато приложението е затворено. Липсващо пътуване добавяте ръчно.</p></div><div class="karte"><h3><span aria-hidden="true">✅</span>Подредени с едно докосване</h3><p>Служебно, до работа или лично: TourDex предлага категория, а вие потвърждавате. Запазете честите места като дом, офис и клиенти и предложенията стават по-точни.</p></div><div class="karte"><h3><span aria-hidden="true">🔢</span>Автомобили и километраж</h3><p>Може да имате няколко автомобила с регистрационен номер. Въвеждате километража веднъж и TourDex го води нататък с всяко пътуване. Ако следващото отчитане покаже, че липсва пътуване, приложението ви подсказва.</p></div><div class="karte"><h3><span aria-hidden="true">📄</span>Списък на пътуванията в PDF (Pro)</h3><p>Един PDF за месец и автомобил: дата, часове, начало, цел, повод, категория, километраж и разстояние – по желание с ваше лого и цвят. За вашия архив, работодателя или счетоводителя.</p></div><div class="karte"><h3><span aria-hidden="true">🔒</span>Промените остават видими</h3><p>Ако по-късно промените пътуване, TourDex отбелязва какво и кога е променено, а PDF файлът го показва. Потвърдените пътувания не се изтриват, а се анулират с причина.</p></div><div class="karte"><h3><span aria-hidden="true">🛡</span>Вашите данни</h3><p>Без профил всички пътувания остават на устройството ви. С профил може да ги запазите онлайн и да ги ползвате на няколко устройства. Без реклами и без проследяване от трети страни.</p></div><div class="karte"><h3><span aria-hidden="true">🌍</span>На вашия език</h3><p>Приложението е на 14 езика.</p></div><div class="karte"><h3><span aria-hidden="true">📍</span>Местоположение във фонов режим</h3><p>TourDex използва местоположението ви във фонов режим, за да разпознава пътуванията автоматично. Може да го изключите по всяко време в настройките.</p></div></div>
+    </div></section>
+
+    <section id="pro"><div class="wrap">
+      <h2>Безплатно и Pro</h2>
+      <p class="lead">Безплатно: 10 пътувания на месец. Pro: неограничен брой пътувания и списък в PDF с ваше лого – месечно или годишно.</p>
+      <h2 style="margin-top:36px">За кого</h2>
+      <p class="lead">Самонаети, търговски представители, майстори и всички, които искат да следят километрите си.</p>
+      <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;hl=bg&amp;referrer=utm_source%3Dtourdex-landing%26utm_medium%3Dweb%26utm_campaign%3Dbg-abschluss" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div>
+    </div></section>
+
+    <section id="faq" class="soft"><div class="wrap">
+      <h2>Въпроси за TourDex</h2>
+      <div class="faq"><details><summary>Трябва ли да пускам приложението преди всяко пътуване?</summary><p>Не. TourDex разпознава пътуванията във фонов режим. Ако някое липсва, може да го добавите ръчно.</p></details><details><summary>Защо едно пътуване не е записано?</summary><p>Проверете две настройки на телефона: достъпът до местоположението за TourDex трябва да е „Разрешаване във всички случаи“, а използването на батерията – „Неограничено“. Липсващото пътуване може да добавите ръчно.</p></details><details><summary>Къде се съхраняват пътуванията ми?</summary><p>На телефона ви. Ако създадете профил, те се съхраняват и в център за данни в ЕС (Франкфурт) и може да ги ползвате на няколко устройства.</p></details><details><summary>Ще приеме ли данъчната служба дневника ми?</summary><p>Това зависи от правилата във вашата държава. TourDex ви помага да записвате пътуванията, но не можем да обещаем, че данъчната служба ще ги приеме. При съмнение попитайте счетоводителя си.</p></details><details><summary>Как да прекратя Pro?</summary><p>Ако сте купили Pro в приложението, отворете „Още“ → „Управление на абонамента“. Ако сте го купили в браузъра, използвайте страницата <a href="https://dexware.app/bg/kuendigen.html?app=tourdex">„Прекратете договорите тук“</a>.</p></details></div>
+    </div></section>
+
+    <section id="contact"><div class="wrap">
+      <h2>Контакт и помощ</h2>
+      <p class="lead">Alexander Pfalz, еднолично предприятие<br />Hofsatz 29<br />7082 Donnerskirchen<br />Австрия</p>
+      <p class="lead">Въпроси? <a href="mailto:support@dexware.app?subject=TourDex">support@dexware.app</a></p>
+      <p class="note">Забележка: TourDex е инструмент на Dexware и не замества данъчна или правна консултация. Списъкът в приложението не замества документи, които се изискват по местните правила – проверете какво важи за вас. За предложение на категория данните за пътуването се изпращат до ИИ услугата Anthropic (САЩ) само след ваше съгласие.</p>
+    </div></section>
+  </main>
+
+  <footer><div class="wrap">
+    <div><a class="brand" href="/bg/" aria-label="TourDex"><img src="/assets/apps/tourdex.webp" alt="" width="32" height="32" loading="lazy" /><span class="wm">Tour<span>Dex</span></span></a><p style="margin-top:10px">© 2026 TourDex · <a href="https://dexware.app/">Dexware</a></p></div>
+    <nav aria-label="Правна информация"><a href="/bg/privacy.html">Политика за поверителност</a><a href="/bg/terms.html">Общи условия</a><a href="/bg/imprint.html">Правна информация</a><a href="/bg/delete-account.html">Изтриване на профила и данните</a><a href="/bg/support.html">Помощ и контакт</a><a href="https://dexware.app/bg/kuendigen.html?app=tourdex">Прекратете договорите тук</a><a href="https://dexware.app/bg/widerrufen.html?app=tourdex">Отказ от договора</a></nav>
+    <nav class="langs" aria-label="Език"><a href="/" hreflang="de" lang="de">Deutsch</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/" hreflang="pl" lang="pl">Polski</a><a href="/cs/" hreflang="cs" lang="cs">Čeština</a><a href="/hu/" hreflang="hu" lang="hu">Magyar</a><a href="/ro/" hreflang="ro" lang="ro">Română</a><span lang="bg" aria-current="page">Български</span><a href="/fi/" hreflang="fi" lang="fi">Suomi</a><a href="/sv/" hreflang="sv" lang="sv">Svenska</a><a href="/nb/" hreflang="nb" lang="nb">Norsk bokmål</a><a href="/da/" hreflang="da" lang="da">Dansk</a></nav>
+  </div></footer>
 </body>
 </html>

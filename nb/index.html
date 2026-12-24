@@ -1,15 +1,132 @@
 <!DOCTYPE html>
 <html lang="nb">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>TourDex</title>
-<meta name="robots" content="noindex, follow" />
-<link rel="canonical" href="https://tourdex.dexware.app/" />
-<meta http-equiv="refresh" content="0; url=/" />
-<style>body { background: #0a1119; color: #f6f5f7; font-family: system-ui, sans-serif; padding: 48px 24px; } a { color: #8db8fb; }</style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Automatisk kjørebok | TourDex</title>
+  <meta name="description" content="Automatisk kjørebok: oppdager turer med GPS, jobb eller privat, med PDF. Gratis: 10 turer per måned." />
+  <meta name="theme-color" content="#0a1119" />
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
+  <link rel="canonical" href="https://tourdex.dexware.app/nb/" />
+  <link rel="alternate" hreflang="de" href="https://tourdex.dexware.app/" />
+  <link rel="alternate" hreflang="en" href="https://tourdex.dexware.app/en/" />
+  <link rel="alternate" hreflang="fr" href="https://tourdex.dexware.app/fr/" />
+  <link rel="alternate" hreflang="it" href="https://tourdex.dexware.app/it/" />
+  <link rel="alternate" hreflang="nl" href="https://tourdex.dexware.app/nl/" />
+  <link rel="alternate" hreflang="pl" href="https://tourdex.dexware.app/pl/" />
+  <link rel="alternate" hreflang="cs" href="https://tourdex.dexware.app/cs/" />
+  <link rel="alternate" hreflang="hu" href="https://tourdex.dexware.app/hu/" />
+  <link rel="alternate" hreflang="ro" href="https://tourdex.dexware.app/ro/" />
+  <link rel="alternate" hreflang="bg" href="https://tourdex.dexware.app/bg/" />
+  <link rel="alternate" hreflang="fi" href="https://tourdex.dexware.app/fi/" />
+  <link rel="alternate" hreflang="sv" href="https://tourdex.dexware.app/sv/" />
+  <link rel="alternate" hreflang="nb" href="https://tourdex.dexware.app/nb/" />
+  <link rel="alternate" hreflang="da" href="https://tourdex.dexware.app/da/" />
+  <link rel="alternate" hreflang="x-default" href="https://tourdex.dexware.app/en/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TourDex" />
+  <meta property="og:locale" content="nb_NO" />
+  <meta property="og:title" content="TourDex: kjørebok" />
+  <meta property="og:description" content="Automatisk kjørebok: oppdager turer med GPS, jobb eller privat, med PDF. Gratis: 10 turer per måned." />
+  <meta property="og:url" content="https://tourdex.dexware.app/nb/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://tourdex.dexware.app/nb/#webpage","url":"https://tourdex.dexware.app/nb/","name":"TourDex: kjørebok","description":"Automatisk kjørebok: oppdager turer med GPS, jobb eller privat, med PDF. Gratis: 10 turer per måned.","inLanguage":"nb","isPartOf":{"@type":"WebSite","url":"https://tourdex.dexware.app/","name":"TourDex"},"publisher":{"@type":"Organization","@id":"https://dexware.app/#organization","name":"Dexware","url":"https://dexware.app/"}},{"@type":"FAQPage","@id":"https://tourdex.dexware.app/nb/#faq","inLanguage":"nb","mainEntity":[{"@type":"Question","name":"Må jeg starte appen før hver tur?","acceptedAnswer":{"@type":"Answer","text":"Nei. TourDex oppdager turene dine i bakgrunnen. Hvis en tur mangler, kan du legge den til for hånd."}},{"@type":"Question","name":"Hvorfor ble ikke en tur registrert?","acceptedAnswer":{"@type":"Answer","text":"Sjekk to innstillinger på telefonen: posisjonstilgangen for TourDex må stå på «Tillat hele tiden», og batteribruken på «Ubegrenset». Turen som mangler, kan du legge til for hånd."}},{"@type":"Question","name":"Hvor lagres turene mine?","acceptedAnswer":{"@type":"Answer","text":"På telefonen din. Hvis du oppretter en konto, lagres de også i et datasenter i EU (Frankfurt), og du kan bruke dem på flere enheter."}},{"@type":"Question","name":"Godtar skattemyndighetene kjøreboken min?","acceptedAnswer":{"@type":"Answer","text":"Det kommer an på reglene i landet ditt. TourDex hjelper deg med å notere turene, men vi kan ikke love at skattemyndighetene godtar dem. Spør en skatterådgiver hvis du er usikker."}},{"@type":"Question","name":"Hvordan sier jeg opp Pro?","acceptedAnswer":{"@type":"Answer","text":"Hvis du kjøpte Pro i appen, går du til «Mer» → «Administrer abonnement». Hvis du kjøpte det i nettleseren, bruker du siden «Si opp avtaler her»."}}]}]}</script>
+  <link rel="preload" href="/assets/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+  <style>
+    @font-face{font-family:'Inter';src:url('/assets/inter-latin-var.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+    :root{--accent:#3B82F6;--knopf:#3371d6;--auf:#ffffff;--bg:#0a1119;--soft:#0d1621;--surface:#111c2a;--border:rgba(255,255,255,.085);--ink:#f6f5f7;--muted:#aab2bd;--link:#8db8fb;--wrap:1040px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--bg);color:var(--ink);font:400 16px/1.6 'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    a{color:var(--link);text-decoration:none}
+    a:hover{text-decoration:underline}
+    a:focus-visible,summary:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:6px}
+    .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+    .top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+    .top .wrap{display:flex;align-items:center;gap:24px;height:64px}
+    .brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;font-size:18px;letter-spacing:-.02em}
+    .brand:hover{text-decoration:none}
+    .brand img{border-radius:8px}
+    .brand .wm span{color:var(--link)}
+    .top .btn{margin-left:auto}
+    .btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 22px;border-radius:14px;font-weight:600;font-size:15.5px;background:var(--knopf);color:var(--auf)}
+    .btn:hover{text-decoration:none;filter:brightness(1.08)}
+    .btn.sm{height:44px;padding:0 16px;font-size:14px;border-radius:12px}
+    .btn svg{width:15px;height:15px;fill:currentColor}
+    .hero .wrap{padding-top:56px;padding-bottom:52px}
+    .kicker{display:block;font-size:14px;font-weight:600;color:var(--link);margin-bottom:14px}
+    h1{font-size:clamp(30px,4.4vw,48px);line-height:1.12;font-weight:700;letter-spacing:-.025em;max-width:820px;overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto}
+    .sub{margin-top:18px;font-size:18px;color:var(--muted);max-width:720px}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    section{padding:56px 0}
+    section.soft{background:var(--soft);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+    h2{font-size:clamp(23px,3vw,32px);line-height:1.2;font-weight:650;letter-spacing:-.02em;max-width:780px;overflow-wrap:anywhere}
+    .lead{margin-top:12px;font-size:17px;color:var(--muted);max-width:760px}
+    .karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:16px;margin-top:26px}
+    .karte{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px}
+    .karte h3{font-size:16.5px;font-weight:650;line-height:1.35;margin-bottom:6px;overflow-wrap:anywhere}
+    .karte h3 span{margin-right:8px}
+    .karte :is(p,ul){font-size:15px;color:var(--muted)}
+    .karte ul{padding-left:20px;margin:2px 0 8px}
+    .faq{margin-top:22px;max-width:860px;display:grid;gap:10px}
+    .faq details{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:0 18px}
+    .faq summary{cursor:pointer;font-weight:600;font-size:16px;padding:14px 0}
+    .faq details p{padding-bottom:14px;font-size:15px;color:var(--muted)}
+    .note{margin-top:22px;font-size:14px;color:var(--muted);max-width:860px}
+    footer{border-top:1px solid var(--border);padding:32px 0 44px;font-size:14px;color:var(--muted)}
+    footer .wrap{display:flex;flex-wrap:wrap;gap:18px 36px;justify-content:space-between}
+    footer nav{display:flex;flex-wrap:wrap;gap:0 20px}
+    footer nav :is(a,span){padding:8px 0}
+    footer a{color:var(--muted)}
+    footer a:hover{color:var(--ink)}
+    footer .langs{flex-basis:100%;gap:0 16px;padding-top:14px;border-top:1px solid var(--border)}
+    footer .langs span{color:var(--ink)}
+  </style>
 </head>
 <body>
-<p>Åpne den tyske versjonen: <a href="/">https://tourdex.dexware.app/</a></p>
+  <header class="top"><div class="wrap"><a class="brand" href="/nb/" aria-label="TourDex"><img src="/assets/apps/tourdex.webp" alt="" width="32" height="32" /><span class="wm">Tour<span>Dex</span></span></a><a class="btn sm" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;hl=no&amp;referrer=utm_source%3Dtourdex-landing%26utm_medium%3Dweb%26utm_campaign%3Dnb-leiste" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div></header>
+
+  <main>
+    <div class="hero"><div class="wrap">
+      <span class="kicker">Automatisk kjørebok</span>
+      <h1>TourDex: kjørebok</h1>
+      <p class="sub">TourDex fører kjøreboken mens du kjører: appen oppdager bilturene dine med GPS i bakgrunnen, uten at du må trykke på en knapp før hver tur. Ved slutten av måneden har du en ryddig oversikt over alle turene.</p>
+      <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;hl=no&amp;referrer=utm_source%3Dtourdex-landing%26utm_medium%3Dweb%26utm_campaign%3Dnb-kopf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div>
+    </div></div>
+
+    <section id="features" class="soft"><div class="wrap">
+      <h2>Hva TourDex gjør</h2>
+      <div class="karten"><div class="karte"><h3><span aria-hidden="true">🚗</span>Turer som oppdages automatisk</h3><p>Sett deg inn og kjør: TourDex lagrer start, mål, klokkeslett og avstand, også når appen er lukket. En tur som mangler, legger du til for hånd.</p></div><div class="karte"><h3><span aria-hidden="true">✅</span>Sortert med ett trykk</h3><p>Jobb, arbeidsreise eller privat: TourDex foreslår en kategori, og du bekrefter. Lagre steder du ofte besøker, som hjem, kontor og kunder, så blir forslagene bedre.</p></div><div class="karte"><h3><span aria-hidden="true">🔢</span>Kjøretøy og kilometerstand</h3><p>Bruk flere kjøretøy med registreringsnummer. Oppgi kilometerstanden én gang, så teller TourDex videre med hver tur. Hvis neste avlesning viser at en tur mangler, får du et hint.</p></div><div class="karte"><h3><span aria-hidden="true">📄</span>Kjørebok som PDF (Pro)</h3><p>Én PDF per måned og kjøretøy: dato, klokkeslett, start, mål, formål, kategori, kilometerstand og avstand – med egen logo og farge om du vil. Til ditt eget arkiv, arbeidsgiveren eller regnskapsføreren.</p></div><div class="karte"><h3><span aria-hidden="true">🔒</span>Endringer er synlige</h3><p>Hvis du endrer en tur i ettertid, noterer TourDex hva som ble endret og når, og det står i PDF-en. Bekreftede turer slettes ikke, men annulleres med begrunnelse.</p></div><div class="karte"><h3><span aria-hidden="true">🛡</span>Dine data</h3><p>Uten konto blir alle turer på enheten din. Med konto kan du sikkerhetskopiere dem og bruke dem på flere enheter. Ingen reklame og ingen sporing fra tredjeparter.</p></div><div class="karte"><h3><span aria-hidden="true">🌍</span>Ditt språk</h3><p>Appen finnes på 14 språk.</p></div><div class="karte"><h3><span aria-hidden="true">📍</span>Posisjon i bakgrunnen</h3><p>TourDex bruker posisjonen din i bakgrunnen for å oppdage turer automatisk. Du kan slå det av når som helst i innstillingene.</p></div></div>
+    </div></section>
+
+    <section id="pro"><div class="wrap">
+      <h2>Gratis og Pro</h2>
+      <p class="lead">Gratis: 10 turer per måned. Pro: ubegrenset antall turer og kjørebok som PDF med egen logo – per måned eller år.</p>
+      <h2 style="margin-top:36px">For hvem</h2>
+      <p class="lead">Selvstendig næringsdrivende, selgere, håndverkere og alle som vil ha oversikt over kjøringen sin.</p>
+      <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;hl=no&amp;referrer=utm_source%3Dtourdex-landing%26utm_medium%3Dweb%26utm_campaign%3Dnb-abschluss" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div>
+    </div></section>
+
+    <section id="faq" class="soft"><div class="wrap">
+      <h2>Spørsmål om TourDex</h2>
+      <div class="faq"><details><summary>Må jeg starte appen før hver tur?</summary><p>Nei. TourDex oppdager turene dine i bakgrunnen. Hvis en tur mangler, kan du legge den til for hånd.</p></details><details><summary>Hvorfor ble ikke en tur registrert?</summary><p>Sjekk to innstillinger på telefonen: posisjonstilgangen for TourDex må stå på «Tillat hele tiden», og batteribruken på «Ubegrenset». Turen som mangler, kan du legge til for hånd.</p></details><details><summary>Hvor lagres turene mine?</summary><p>På telefonen din. Hvis du oppretter en konto, lagres de også i et datasenter i EU (Frankfurt), og du kan bruke dem på flere enheter.</p></details><details><summary>Godtar skattemyndighetene kjøreboken min?</summary><p>Det kommer an på reglene i landet ditt. TourDex hjelper deg med å notere turene, men vi kan ikke love at skattemyndighetene godtar dem. Spør en skatterådgiver hvis du er usikker.</p></details><details><summary>Hvordan sier jeg opp Pro?</summary><p>Hvis du kjøpte Pro i appen, går du til «Mer» → «Administrer abonnement». Hvis du kjøpte det i nettleseren, bruker du siden <a href="https://dexware.app/nb/kuendigen.html?app=tourdex">«Si opp avtaler her»</a>.</p></details></div>
+    </div></section>
+
+    <section id="contact"><div class="wrap">
+      <h2>Kontakt og hjelp</h2>
+      <p class="lead">Alexander Pfalz, enkeltpersonforetak<br />Hofsatz 29<br />7082 Donnerskirchen<br />Østerrike</p>
+      <p class="lead">Spørsmål? <a href="mailto:support@dexware.app?subject=TourDex">support@dexware.app</a></p>
+      <p class="note">Merk: TourDex er et verktøy fra Dexware og erstatter ikke skatterådgivning eller juridisk rådgivning. Hva en kjørebok skal inneholde, varierer fra land til land – sjekk hvilke regler som gjelder for deg. For forslag til kategori sendes turdata til KI-tjenesten Anthropic (USA) først når du har samtykket.</p>
+    </div></section>
+  </main>
+
+  <footer><div class="wrap">
+    <div><a class="brand" href="/nb/" aria-label="TourDex"><img src="/assets/apps/tourdex.webp" alt="" width="32" height="32" loading="lazy" /><span class="wm">Tour<span>Dex</span></span></a><p style="margin-top:10px">© 2026 TourDex · <a href="https://dexware.app/">Dexware</a></p></div>
+    <nav aria-label="Juridisk"><a href="/nb/privacy.html">Personvernerklæring</a><a href="/nb/terms.html">Generelle forretningsvilkår</a><a href="/nb/imprint.html">Juridisk info</a><a href="/nb/delete-account.html">Slette konto og data</a><a href="/nb/support.html">Hjelp og kontakt</a><a href="https://dexware.app/nb/kuendigen.html?app=tourdex">Si opp avtaler her</a><a href="https://dexware.app/nb/widerrufen.html?app=tourdex">Gå fra avtalen</a></nav>
+    <nav class="langs" aria-label="Språk"><a href="/" hreflang="de" lang="de">Deutsch</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/" hreflang="pl" lang="pl">Polski</a><a href="/cs/" hreflang="cs" lang="cs">Čeština</a><a href="/hu/" hreflang="hu" lang="hu">Magyar</a><a href="/ro/" hreflang="ro" lang="ro">Română</a><a href="/bg/" hreflang="bg" lang="bg">Български</a><a href="/fi/" hreflang="fi" lang="fi">Suomi</a><a href="/sv/" hreflang="sv" lang="sv">Svenska</a><span lang="nb" aria-current="page">Norsk bokmål</span><a href="/da/" hreflang="da" lang="da">Dansk</a></nav>
+  </div></footer>
 </body>
 </html>
