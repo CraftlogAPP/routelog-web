@@ -30,7 +30,7 @@ Aufgezeichnet wird in der App. Im Dexware-Dashboard am Computer siehst du alle F
 - Wie führe ich ein Fahrtenbuch richtig? Zeitnah, lückenlos und in geschlossener Form: jede Fahrt sofort erfassen, auch die privaten, und nichts nachträglich aus der Erinnerung rekonstruieren.
 - Erkennt das Finanzamt ein elektronisches Fahrtenbuch an? Ja, wenn es ordnungsgemäß geführt ist und spätere Änderungen technisch ausgeschlossen oder zumindest dokumentiert sind. Eine frei editierbare Excel-Tabelle erfüllt das nicht.
 - Muss ich die App jedes Mal starten? Nein. Das Tracking läuft im Hintergrund und erkennt Fahrten von selbst. Eine vergessene Fahrt trägst du in Sekunden von Hand nach.
-- In welchen Ländern funktioniert TourDex? Kilometersätze, Währung und Einheiten passen für Deutschland, Österreich, die Schweiz, Großbritannien und die Niederlande. Die App spricht Deutsch, Englisch, Französisch und Niederländisch.
+- In welchen Ländern funktioniert TourDex? Kilometersätze, Währung und Einheiten passen für Deutschland, Österreich, die Schweiz, Großbritannien und die Niederlande. Die App gibt es in 14 Sprachen, darunter Deutsch, Englisch, Französisch, Italienisch, Niederländisch und Polnisch.
 - Kann ich meine Fahrten auch am Computer ansehen? Ja, im Dexware-Dashboard im Browser: Fahrten, Fahrzeuge, Orte und das Fahrtenbuch-PDF.
 - Wo speichert TourDex meine Fahrten? Zuerst auf deinem Gerät. Mit Konto werden sie optional in der EU-Cloud in Frankfurt gesichert. Die Kategorie schlagen Regeln auf dem Gerät vor.
 - Alle Antworten: https://tourdex.dexware.app/#faq
